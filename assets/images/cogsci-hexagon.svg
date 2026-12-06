@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 500" width="620" height="500" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <!-- dashed connections (Philosophy's non-adjacent links + Computer science–Anthropology) -->
+  <g stroke="#6C93DE" stroke-width="1" stroke-dasharray="6 4" fill="none">
+    <line x1="305" y1="55" x2="305" y2="445"/>   <!-- Philosophy – Neuroscience -->
+    <line x1="305" y1="55" x2="136" y2="348"/>   <!-- Philosophy – Computer science -->
+    <line x1="305" y1="55" x2="474" y2="348"/>   <!-- Philosophy – Anthropology -->
+    <line x1="136" y1="348" x2="474" y2="348"/>  <!-- Computer science – Anthropology -->
+  </g>
+
+  <!-- inner solid connections -->
+  <g stroke="#6C93DE" stroke-width="1" fill="none">
+    <line x1="136" y1="153" x2="474" y2="153"/>  <!-- Psychology – Linguistics -->
+    <line x1="136" y1="153" x2="474" y2="348"/>  <!-- Psychology – Anthropology -->
+    <line x1="136" y1="153" x2="305" y2="445"/>  <!-- Psychology – Neuroscience -->
+    <line x1="474" y1="153" x2="136" y2="348"/>  <!-- Linguistics – Computer science -->
+    <line x1="474" y1="153" x2="305" y2="445"/>  <!-- Linguistics – Neuroscience -->
+  </g>
+
+  <!-- outer hexagon -->
+  <polygon points="305,55 474,153 474,348 305,445 136,348 136,153"
+           fill="none" stroke="#3A66C8" stroke-width="2.2" stroke-linejoin="round"/>
+
+  <!-- labels -->
+  <g fill="#15181F" font-size="17">
+    <text x="305" y="40"  text-anchor="middle">Human-computer interaction</text>
+    <text x="488" y="158" text-anchor="start">Psychology</text>
+    <text x="488" y="353" text-anchor="start">Design</text>
+    <text x="305" y="472" text-anchor="middle">Interaction design</text>
+    <text x="122" y="357" text-anchor="end">Research</text>
+    <text x="122" y="150" text-anchor="end">Computer</text>
+    <text x="122" y="169" text-anchor="end">science</text>
+  </g>
+</svg>

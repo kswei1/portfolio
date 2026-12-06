@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1198" height="529" viewBox="48 180 1198 529" role="img"><title>Slide 9 workspace diagrams</title><g transform="translate(-28 0)">
+<rect x="475.789" y="520.058" width="328" height="184.5" rx="13" fill="#E7E7EA"/>
+<rect x="483.401" y="532.126" width="313.091" height="12.138" rx="3.035" fill="#B9BBC5"/>
+<rect x="483.401" y="553.975" width="180.4" height="138.375" rx="13" fill="#F2F2F4"/>
+<rect x="668.274" y="553.975" width="128.218" height="138.375" rx="13" fill="#F7DCDC"/>
+<text x="572.831" y="623.372" dominant-baseline="central" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#BFC1C5">Main workspace</text>
+<text x="731.858" y="625.006" dominant-baseline="central" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#56415F" fill-opacity="0.4">Shared panel</text>
+<rect x="674.983" y="567.327" width="114.8" height="27.918" rx="6.979" fill="#ECC1C4"/>
+<rect x="676.474" y="569.754" width="57.4" height="23.062" rx="5.766" fill="#FFFFFF"/>
+<text x="705.174" y="581.113" dominant-baseline="central" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#52363C">Details</text>
+<text x="761.274" y="580.678" dominant-baseline="central" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#52363C" fill-opacity="0.8">Preview</text>
+<rect x="76" y="254" width="328" height="184.5" rx="13" fill="#E7E7EA"/>
+<rect x="84.542" y="263.19" width="310.917" height="9.919" rx="2.48" fill="#B9BBC5"/>
+<rect x="84.542" y="281.045" width="99.938" height="146.806" rx="13" fill="#E0EAF9"/>
+<rect x="189.604" y="281.045" width="99.938" height="146.806" rx="13" fill="#F2F2F4"/>
+<rect x="294.667" y="281.045" width="100.792" height="146.806" rx="13" fill="#FAE7DB"/>
+<rect x="87.958" y="286.005" width="23.062" height="136.887" rx="5.766" fill="#C5D6EF"/>
+<rect x="91.375" y="291.956" width="16.229" height="18.847" rx="4.057" fill="#FFFFFF"/>
+<ellipse cx="99.49" cy="301.38" rx="2.99" ry="3.472" fill="#526584"/>
+<ellipse cx="99.49" cy="325.186" rx="2.99" ry="3.472" fill="#526584"/>
+<ellipse cx="99.49" cy="348.993" rx="2.99" ry="3.472" fill="#526584"/>
+<ellipse cx="99.49" cy="372.799" rx="2.99" ry="3.472" fill="#526584"/>
+<ellipse cx="99.49" cy="396.606" rx="2.99" ry="3.472" fill="#526584"/>
+<text x="149.472" y="298.123" dominant-baseline="central" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#303347">Block Tree</text>
+<text x="239.573" y="352.96" dominant-baseline="central" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13.333" font-weight="400" fill="#303347">Editor</text>
+<text x="345.063" y="352.96" dominant-baseline="central" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13.333" font-weight="400" fill="#303347">Preview</text>
+<rect x="475.731" y="253.733" width="328" height="184.5" rx="13" fill="#E7E7EA"/>
+<rect x="484.542" y="263.652" width="310.917" height="9.919" rx="2.48" fill="#B9BBC5"/>
+<rect x="484.542" y="281.507" width="99.938" height="146.806" rx="13" fill="#E0EAF9"/>
+<rect x="589.604" y="281.507" width="99.938" height="146.806" rx="13" fill="#F2F2F4"/>
+<rect x="694.667" y="281.507" width="100.792" height="146.806" rx="13" fill="#FAE7DB"/>
+<rect x="487.958" y="286.467" width="23.062" height="136.887" rx="5.766" fill="#C5D6EF"/>
+<ellipse cx="499.49" cy="301.842" rx="2.99" ry="3.472" fill="#526584"/>
+<rect x="491.375" y="316.225" width="16.229" height="18.847" rx="4.057" fill="#FFFFFF"/>
+<ellipse cx="499.49" cy="325.648" rx="2.99" ry="3.472" fill="#526584"/>
+<ellipse cx="499.49" cy="349.455" rx="2.99" ry="3.472" fill="#526584"/>
+<ellipse cx="499.49" cy="373.261" rx="2.99" ry="3.472" fill="#526584"/>
+<ellipse cx="499.49" cy="397.067" rx="2.99" ry="3.472" fill="#526584"/>
+<text x="551.354" y="298.668" dominant-baseline="central" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#303347">Experiments</text>
+<text x="639.573" y="353.422" dominant-baseline="central" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13.333" font-weight="400" fill="#303347">Editor</text>
+<text x="744.558" y="353.422" dominant-baseline="central" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13.333" font-weight="400" fill="#303347">Preview</text>
+<rect x="876" y="254" width="328" height="184.5" rx="13" fill="#E7E7EA"/>
+<rect x="884.542" y="263.919" width="310.917" height="9.919" rx="2.48" fill="#B9BBC5"/>
+<rect x="884.542" y="282.033" width="99.938" height="146.806" rx="13" fill="#E0EAF9"/>
+<rect x="989.604" y="281.774" width="99.938" height="146.806" rx="13" fill="#F2F2F4"/>
+<rect x="1094.667" y="281.774" width="100.792" height="146.806" rx="13" fill="#FAE7DB"/>
+<rect x="887.958" y="286.734" width="23.062" height="136.887" rx="5.766" fill="#C5D6EF"/>
+<ellipse cx="899.49" cy="302.109" rx="2.99" ry="3.472" fill="#526584"/>
+<ellipse cx="899.49" cy="325.915" rx="2.99" ry="3.472" fill="#526584"/>
+<rect x="891.375" y="340.298" width="16.229" height="18.847" rx="4.057" fill="#FFFFFF"/>
+<ellipse cx="899.49" cy="349.722" rx="2.99" ry="3.472" fill="#526584"/>
+<ellipse cx="899.49" cy="373.528" rx="2.99" ry="3.472" fill="#526584"/>
+<ellipse cx="899.49" cy="397.335" rx="2.99" ry="3.472" fill="#526584"/>
+<text x="950.307" y="299.133" dominant-baseline="central" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#303347">Targeting</text>
+<text x="1039.573" y="353.69" dominant-baseline="central" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13.333" font-weight="400" fill="#303347">Editor</text>
+<text x="1144.558" y="353.69" dominant-baseline="central" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13.333" font-weight="400" fill="#303347">Preview</text>
+<rect x="134.937" y="438.5" width="2.5" height="18.5" rx="0" fill="#708CB8"/>
+<rect x="534.938" y="438.5" width="2.5" height="18.5" rx="0" fill="#708CB8"/>
+<rect x="934.938" y="438.5" width="2.5" height="18.5" rx="0" fill="#708CB8"/>
+<rect x="134.937" y="456" width="802.5" height="2.5" rx="0" fill="#708CB8"/>
+<rect x="345.062" y="438.5" width="2.5" height="44.5" rx="0" fill="#BE896E"/>
+<rect x="745.062" y="438.5" width="2.5" height="44.5" rx="0" fill="#BE896E"/>
+<rect x="1145.062" y="438.5" width="2.5" height="44.5" rx="0" fill="#BE896E"/>
+<rect x="345.062" y="482" width="802.5" height="2.5" rx="0" fill="#BE896E"/>
+<rect x="704.242" y="456" width="2.5" height="109.334" rx="0" fill="#708CB8"/>
+<ellipse cx="705.492" cy="565.334" rx="5" ry="5" fill="#708CB8"/>
+<rect x="760.616" y="482" width="2.5" height="82.899" rx="0" fill="#BE896E"/>
+<ellipse cx="761.866" cy="564.899" rx="5" ry="5" fill="#BE896E"/>
+<rect x="117" y="313" width="61" height="15" rx="3.75" fill="#CBDCF2"/>
+<rect x="124" y="318" width="33" height="4" rx="1" fill="#A8BCD8"/>
+<rect x="122" y="328" width="1.4" height="80" rx="0" fill="#A8BCD8"/>
+<rect x="122" y="340" width="7" height="1.4" rx="0" fill="#A8BCD8"/>
+<rect x="130" y="334" width="47" height="13" rx="3.25" fill="#F8FAFF"/>
+<rect x="135" y="339" width="34" height="3" rx="0.75" fill="#A8BCD8"/>
+<rect x="122" y="359" width="7" height="1.4" rx="0" fill="#A8BCD8"/>
+<rect x="130" y="353" width="47" height="13" rx="3.25" fill="#F8FAFF"/>
+<rect x="135" y="358" width="28" height="3" rx="0.75" fill="#A8BCD8"/>
+<rect x="122" y="378" width="7" height="1.4" rx="0" fill="#A8BCD8"/>
+<rect x="130" y="372" width="47" height="13" rx="3.25" fill="#F8FAFF"/>
+<rect x="135" y="377" width="37" height="3" rx="0.75" fill="#A8BCD8"/>
+<rect x="122" y="397" width="7" height="1.4" rx="0" fill="#A8BCD8"/>
+<rect x="130" y="391" width="47" height="13" rx="3.25" fill="#F8FAFF"/>
+<rect x="135" y="396" width="31" height="3" rx="0.75" fill="#A8BCD8"/>
+<rect x="517" y="314.077" width="61" height="39" rx="9.75" fill="#F8FAFF"/>
+<rect x="523" y="321" width="32" height="4" rx="1" fill="#A8BCD8"/>
+<rect x="523" y="331" width="21" height="14" rx="3.5" fill="#CBDCF2"/>
+<rect x="547.876" y="331" width="23" height="14" rx="3.5" fill="#CBDCF2"/>
+<rect x="517" y="362" width="61" height="39" rx="9.75" fill="#F8FAFF"/>
+<rect x="523" y="369" width="32" height="4" rx="1" fill="#A8BCD8"/>
+<rect x="523" y="379" width="21" height="14" rx="3.5" fill="#CBDCF2"/>
+<rect x="548" y="379" width="23" height="14" rx="3.5" fill="#CBDCF2"/>
+<rect x="917" y="314" width="61" height="25" rx="6.25" fill="#F8FAFF"/>
+<rect x="923" y="318" width="22" height="7" rx="1.75" fill="#CBDCF2"/>
+<rect x="923" y="329" width="34" height="3" rx="0.75" fill="#A8BCD8"/>
+<ellipse cx="970" cy="322" rx="2" ry="2" fill="#A8BCD8"/>
+<rect x="917" y="344" width="61" height="25" rx="6.25" fill="#F8FAFF"/>
+<rect x="923" y="348" width="29" height="7" rx="1.75" fill="#CBDCF2"/>
+<rect x="923" y="359" width="34" height="3" rx="0.75" fill="#A8BCD8"/>
+<ellipse cx="970" cy="352" rx="2" ry="2" fill="#A8BCD8"/>
+<rect x="917" y="374" width="61" height="25" rx="6.25" fill="#F8FAFF"/>
+<rect x="923" y="378" width="24" height="7" rx="1.75" fill="#CBDCF2"/>
+<rect x="923" y="389" width="34" height="3" rx="0.75" fill="#A8BCD8"/>
+<ellipse cx="970" cy="382" rx="2" ry="2" fill="#A8BCD8"/>
+</g>
+<text font-family="Inter, Arial, sans-serif" x="48" y="198" font-size="13" font-weight="500" letter-spacing="0.02em" fill="#6B7280">New layout</text>
+<rect x="48" y="210" width="104" height="26" rx="13" fill="#FFFFFF" stroke="#D9D9DE" stroke-width="1"/>
+<text x="65" y="228" font-size="14" text-anchor="middle" font-family="Apple Color Emoji, Inter, Arial, sans-serif">👩🏻‍💼</text>
+<text font-family="Inter, Arial, sans-serif" x="83" y="228" font-size="13" font-weight="400" fill="#303347">Product A</text>
+<text font-family="Inter, Arial, sans-serif" x="162" y="230" font-size="22" fill="#1C1C1C" font-weight="400">Update a page</text>
+<rect x="448" y="210" width="104" height="26" rx="13" fill="#FFFFFF" stroke="#D9D9DE" stroke-width="1"/>
+<text x="465" y="228" font-size="14" text-anchor="middle" font-family="Apple Color Emoji, Inter, Arial, sans-serif">👩🏻‍💼</text>
+<text font-family="Inter, Arial, sans-serif" x="483" y="228" font-size="13" font-weight="400" fill="#303347">Product B</text>
+<text font-family="Inter, Arial, sans-serif" x="562" y="230" font-size="22" fill="#1C1C1C" font-weight="400">Set up an A/B test</text>
+<rect x="848" y="210" width="104" height="26" rx="13" fill="#FFFFFF" stroke="#D9D9DE" stroke-width="1"/>
+<text x="865" y="228" font-size="14" text-anchor="middle" font-family="Apple Color Emoji, Inter, Arial, sans-serif">👩🏻‍💼</text>
+<text font-family="Inter, Arial, sans-serif" x="883" y="228" font-size="13" font-weight="400" fill="#303347">Product C</text>
+<text font-family="Inter, Arial, sans-serif" x="962" y="230" font-size="22" fill="#1C1C1C" font-weight="400">Set up targeting</text>
+<text font-family="Inter, Arial, sans-serif" x="48" y="548" font-size="13" font-weight="500" letter-spacing="0.02em" fill="#6B7280">Old layout</text>
+<text font-family="Inter, Arial, sans-serif" x="48" y="580" font-size="18" fill="#1C1C1C" font-weight="400">One right-side panel</text>
+<text font-family="Inter, Arial, sans-serif" x="48" y="604" font-size="18" fill="#1C1C1C" font-weight="400">Switch views with a toggle</text>
+</svg>

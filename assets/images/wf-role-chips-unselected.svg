@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="857" height="36" viewBox="0 -2 857 36" preserveAspectRatio="xMinYMid meet" role="img" aria-labelledby="title"><title id="title">Seven Block Builder user roles</title>
+<g transform="translate(0 0)" stroke-width="1">
+<rect x="5" y="5" width="76" height="26.17" rx="13.085" fill="#fff" stroke="#dedfe3"/>
+<rect x="2.5" y="2.5" width="76" height="26.17" rx="13.085" fill="#fff" stroke="#dedfe3"/>
+<rect width="76" height="26.17" rx="13.085" fill="#fff" stroke="#d9dbe0"/>
+<text x="14" y="17.5" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji" font-size="12">👩🏻‍💼</text>
+<text x="26" y="17.5" fill="#17181b" font-family="Inter, Arial, sans-serif" font-size="12">Product</text>
+</g>
+<g transform="translate(100 0)" stroke-width="1">
+<rect x="5" y="5" width="104" height="26.17" rx="13.085" fill="#fff" stroke="#dedfe3"/>
+<rect x="2.5" y="2.5" width="104" height="26.17" rx="13.085" fill="#fff" stroke="#dedfe3"/>
+<rect width="104" height="26.17" rx="13.085" fill="#fff" stroke="#d9dbe0"/>
+<text x="14" y="17.5" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji" font-size="12">👨🏿‍💻</text>
+<text x="26" y="17.5" fill="#17181b" font-family="Inter, Arial, sans-serif" font-size="12">Engineering</text>
+</g>
+<g transform="translate(228 0)" stroke-width="1">
+<rect x="5" y="5" width="143" height="26.17" rx="13.085" fill="#fff" stroke="#dedfe3"/>
+<rect x="2.5" y="2.5" width="143" height="26.17" rx="13.085" fill="#fff" stroke="#dedfe3"/>
+<rect width="143" height="26.17" rx="13.085" fill="#fff" stroke="#d9dbe0"/>
+<text x="14" y="17.5" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji" font-size="12">🧑🏽‍💼</text>
+<text x="26" y="17.5" fill="#17181b" font-family="Inter, Arial, sans-serif" font-size="12">Business Analytics</text>
+</g>
+<g transform="translate(395 0)" stroke-width="1">
+<rect x="5" y="5" width="106" height="26.17" rx="13.085" fill="#fff" stroke="#dedfe3"/>
+<rect x="2.5" y="2.5" width="106" height="26.17" rx="13.085" fill="#fff" stroke="#dedfe3"/>
+<rect width="106" height="26.17" rx="13.085" fill="#fff" stroke="#d9dbe0"/>
+<text x="14" y="17.5" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji" font-size="12">👨🏼‍💼</text>
+<text x="26" y="17.5" fill="#17181b" font-family="Inter, Arial, sans-serif" font-size="12">Commercial</text>
+</g>
+<g transform="translate(525 0)" stroke-width="1">
+<rect x="5" y="5" width="93" height="26.17" rx="13.085" fill="#fff" stroke="#dedfe3"/>
+<rect x="2.5" y="2.5" width="93" height="26.17" rx="13.085" fill="#fff" stroke="#dedfe3"/>
+<rect width="93" height="26.17" rx="13.085" fill="#fff" stroke="#d9dbe0"/>
+<text x="14" y="17.5" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji" font-size="12">👩🏾‍💼</text>
+<text x="26" y="17.5" fill="#17181b" font-family="Inter, Arial, sans-serif" font-size="12">Marketing</text>
+</g>
+<g transform="translate(642 0)" stroke-width="1">
+<rect x="5" y="5" width="72" height="26.17" rx="13.085" fill="#fff" stroke="#dedfe3"/>
+<rect x="2.5" y="2.5" width="72" height="26.17" rx="13.085" fill="#fff" stroke="#dedfe3"/>
+<rect width="72" height="26.17" rx="13.085" fill="#fff" stroke="#d9dbe0"/>
+<text x="14" y="17.5" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji" font-size="12">🧑🏻‍🎨</text>
+<text x="26" y="17.5" fill="#17181b" font-family="Inter, Arial, sans-serif" font-size="12">Design</text>
+</g>
+<g transform="translate(738 0)" stroke-width="1">
+<rect x="5" y="5" width="112" height="26.17" rx="13.085" fill="#fff" stroke="#dedfe3"/>
+<rect x="2.5" y="2.5" width="112" height="26.17" rx="13.085" fill="#fff" stroke="#dedfe3"/>
+<rect width="112" height="26.17" rx="13.085" fill="#fff" stroke="#d9dbe0"/>
+<text x="14" y="17.5" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji" font-size="12">👩🏽‍🔬</text>
+<text x="26" y="17.5" fill="#17181b" font-family="Inter, Arial, sans-serif" font-size="12">Data Science</text>
+</g>
+</svg>
