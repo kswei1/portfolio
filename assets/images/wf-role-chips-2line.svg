@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="571" height="105" viewBox="0 0 571 105" font-family="Helvetica Neue, Arial, Apple Color Emoji, Segoe UI Emoji, sans-serif">
+<rect x="16" y="16" width="94" height="29" rx="14" fill="#fff" stroke="#dedfe5" />
+<rect x="12" y="12" width="94" height="29" rx="14" fill="#fff" stroke="#dedfe5" />
+<rect x="8" y="8" width="94" height="29" rx="14" fill="#fff" stroke="#dedfe5" />
+<text x="55" y="27" text-anchor="middle" font-size="13" fill="#54545e">👩🏻‍💻  Product</text>
+<rect x="131" y="16" width="122" height="29" rx="14" fill="#fff" stroke="#dedfe5" />
+<rect x="127" y="12" width="122" height="29" rx="14" fill="#fff" stroke="#dedfe5" />
+<rect x="123" y="8" width="122" height="29" rx="14" fill="#fff" stroke="#dedfe5" />
+<text x="184" y="27" text-anchor="middle" font-size="13" fill="#54545e">👨🏽‍💻  Engineering</text>
+<rect x="274" y="16" width="154" height="29" rx="14" fill="#fff" stroke="#dedfe5" />
+<rect x="270" y="12" width="154" height="29" rx="14" fill="#fff" stroke="#dedfe5" />
+<rect x="266" y="8" width="154" height="29" rx="14" fill="#fff" stroke="#dedfe5" />
+<text x="343" y="27" text-anchor="middle" font-size="13" fill="#54545e">🧑🏾‍💼  Business Analytics</text>
+<rect x="449" y="16" width="121" height="29" rx="14" fill="#fff" stroke="#dedfe5" />
+<rect x="445" y="12" width="121" height="29" rx="14" fill="#fff" stroke="#dedfe5" />
+<rect x="441" y="8" width="121" height="29" rx="14" fill="#fff" stroke="#dedfe5" />
+<text x="501.5" y="27" text-anchor="middle" font-size="13" fill="#54545e">👩🏼‍💼  Commercial</text>
+<rect x="16" y="68" width="117" height="29" rx="14" fill="#fff" stroke="#dedfe5" />
+<rect x="12" y="64" width="117" height="29" rx="14" fill="#fff" stroke="#dedfe5" />
+<rect x="8" y="60" width="117" height="29" rx="14" fill="#fff" stroke="#dedfe5" />
+<text x="66.5" y="79" text-anchor="middle" font-size="13" fill="#54545e">👨🏻‍💼  Marketing</text>
+<rect x="154" y="68" width="92" height="29" rx="14" fill="#fff" stroke="#dedfe5" />
+<rect x="150" y="64" width="92" height="29" rx="14" fill="#fff" stroke="#dedfe5" />
+<rect x="146" y="60" width="92" height="29" rx="14" fill="#fff" stroke="#dedfe5" />
+<text x="192" y="79" text-anchor="middle" font-size="13" fill="#54545e">🧑🏻‍🎨  Design</text>
+<rect x="267" y="68" width="130" height="29" rx="14" fill="#fff" stroke="#dedfe5" />
+<rect x="263" y="64" width="130" height="29" rx="14" fill="#fff" stroke="#dedfe5" />
+<rect x="259" y="60" width="130" height="29" rx="14" fill="#fff" stroke="#dedfe5" />
+<text x="324" y="79" text-anchor="middle" font-size="13" fill="#54545e">🧑🏾‍🔬  Data Science</text>
+</svg>

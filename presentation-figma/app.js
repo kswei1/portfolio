@@ -84,7 +84,7 @@ const DECKS = {
           { t: "BLOCK BUILDER" },
           { t: "WAYFAIR.COM" }
         ],
-        notes: "Quick bit of context first. Block Builder is Wayfair's internal CMS where teams build and manage customer-facing experiences. Then — it powers 95% of storefront traffic across Wayfair.com, where those experiences come to life."
+        notes: "Quick bit of context first. Block Builder is Wayfair's internal CMS where teams build and manage customer-facing experiences. Then, it powers 95% of storefront traffic across Wayfair.com, where those experiences come to life."
       },
       /* 03a — One platform, 7 job roles, one shared platform */
       {
@@ -105,7 +105,7 @@ const DECKS = {
           { role: "Design", job: "Build Experiences", c: "gray", icon: "globe" },
           { role: "Data Science", job: "Analyze Experiments", c: "gray", icon: "trend" }
         ],
-        notes: "Seven job roles, all working in one shared platform — but each doing very different jobs. Product runs experiments, Marketing builds pages and campaigns, Commercial targets audiences, Engineering debugs, Design iterates, and Data Science and Business Analytics analyze — all in Block Builder."
+        notes: "Seven job roles, all working in one shared platform, but each doing very different jobs. Product runs experiments, Marketing builds pages and campaigns, Commercial targets audiences, Engineering debugs, Design iterates, and Data Science and Business Analytics analyze, all in Block Builder."
       },
       /* 03a-copy — Duplicate of "7 user groups. 8 features. One fixed workspace." */
       {
@@ -145,7 +145,7 @@ const DECKS = {
           { num: "$191.8K", label: "Annual productivity value" },
           { num: "$5M", label: "Incremental gross revenue", sub: "$1M contribution profit" }
         ],
-        notes: "As new teams, workflows, and features were added, the workspace stayed the same. The friction was built into the workflow — and at more than a billion requests a day, small inefficiencies add up. Modeled over a year, that's roughly $191.8K in productivity capacity, up to $5M in incremental gross revenue (about $1M contribution profit), against $19.4K–$20.0K in incremental infrastructure cost."
+        notes: "As new teams, workflows, and features were added, the workspace stayed the same. The friction was built into the workflow, and at more than a billion requests a day, small inefficiencies add up. Modeled over a year, that's roughly $191.8K in productivity capacity, up to $5M in incremental gross revenue (about $1M contribution profit), against $19.4K–$20.0K in incremental infrastructure cost."
       },
       /* 04b — Project challenge */
       {
@@ -169,7 +169,7 @@ const DECKS = {
           { title: "A · Structure across the workspace", desc: "Too many features competing for the same space.", img: IMG + "wf-A-slide5.png", pad: "28px 0" },
           { title: "B · Navigation within the page", desc: "Blocks buried deep in the hierarchy.", img: IMG + "wf-problem2-presentation.png", pad: "0 28px" }
         ],
-        notes: "The inefficiency came from two parts of the experience. First, the workspace structure — users had to scan through capabilities they didn't need. Second, the page hierarchy — users had to drill through layers to reach the block they needed."
+        notes: "The inefficiency came from two parts of the experience. First, the workspace structure, users had to scan through capabilities they didn't need. Second, the page hierarchy, users had to drill through layers to reach the block they needed."
       },
       /* 04 — Problem A */
       {
@@ -223,7 +223,7 @@ const DECKS = {
         cols: [
           { img: IMG + "WF-exploration3.png", seq: [IMG + "WF-exploration3-2.png", IMG + "WF-exploration3-3.png", IMG + "WF-exploration3-4.png", IMG + "WF-exploration3-5.png"], bg: "#F1EFEB" }
         ],
-        notes: "I brought the two solutions together in one 3-panel workspace. Here's how it solves Problem A — the workspace structure becomes a feature panel."
+        notes: "I brought the two solutions together in one 3-panel workspace. Here's how it solves Problem A, the workspace structure becomes a feature panel."
       },
       /* 06 — Problem B */
       {
@@ -264,7 +264,7 @@ const DECKS = {
         img2: IMG + "Wayfair-Block-tree-presentation2.png",
         dissolve: true,
         mediaBg: "#F1EFEB",
-        notes: "We already had the foundation. Block Tree already mapped the page hierarchy — I saw an opportunity to turn it into something users could actually navigate with."
+        notes: "We already had the foundation. Block Tree already mapped the page hierarchy, I saw an opportunity to turn it into something users could actually navigate with."
       },
       /* 11b — Reframed Block Tree (mini tree) */
       {
@@ -299,7 +299,7 @@ const DECKS = {
           IMG + "WF-Blocktree-design-details4.png"
         ],
         mediaCover: true,
-        notes: "The hierarchy needed more than just block names — here are the design details."
+        notes: "The hierarchy needed more than just block names, here are the design details."
       },
       /* 13 — Drawer design tradeoff */
       {
@@ -324,7 +324,7 @@ const DECKS = {
           IMG + "WF-Drawer2.png",
           IMG + "WF-Drawer3.png"
         ],
-        notes: "A closer look at the drawer interaction — click through the sequence to see how it behaves step by step."
+        notes: "A closer look at the drawer interaction, click through the sequence to see how it behaves step by step."
       },
       /* 16 — Section divider: The solution */
       {
@@ -417,7 +417,7 @@ const DECKS = {
       {
         layout: "divider",
         h: "Appendix",
-        notes: "Appendix — supporting detail if there's time or questions."
+        notes: "Appendix, supporting detail if there's time or questions."
       },
       /* 10a — Three design directions */
       {
@@ -430,7 +430,7 @@ const DECKS = {
           { label: "Direction 2", name: "Add a menu for navigation", a: false, b: true, img: IMG + "WF-exploration2.png", tradeoff: "Improved navigation without changing the workspace structure" },
           { label: "Direction 3", name: "3 Panel", a: true, b: "partial", img: IMG + "WF-exploration3.png", tradeoff: "Better structure, hierarchy still needed refinement" }
         ],
-        notes: "I explored three directions. Direction 1 solved Problem B but not A. Direction 2 solved Problem A but not B. Direction 3 solved both — but the real question was the technical part: how to do it without rebuilding the platform."
+        notes: "I explored three directions. Direction 1 solved Problem B but not A. Direction 2 solved Problem A but not B. Direction 3 solved both, but the real question was the technical part: how to do it without rebuilding the platform."
       },
       /* Appendix — Flexible panel architecture (click to switch layout) */
       {
@@ -462,7 +462,7 @@ const DECKS = {
         cols: [
           { videoPlain: "../assets/videos/WF-direction3-problemb", bg: "#F1EFEB", tag: "Prototype validation", from: "Figma Make", to: "10 users + stakeholders" }
         ],
-        notes: "And here's how it solves Problem B — the deep page hierarchy becomes menu / hierarchy navigation."
+        notes: "And here's how it solves Problem B, the deep page hierarchy becomes menu / hierarchy navigation."
       }
     ]
   },
@@ -512,7 +512,7 @@ const DECKS = {
         h: "Blocky was powerful, but users didn’t know where to start.",
         hDim: "but users didn’t know where to start.",
         stats: [
-          { num: "20+", desc: "workflows Blocky could run — create, edit, move blocks, set up A/B tests, and more" },
+          { num: "20+", desc: "workflows Blocky could run: create, edit, move blocks, set up A/B tests, and more" },
           { num: "#3", desc: "most important feature in Block Builder" },
           { num: "22%", desc: "of users weren’t using Blocky", red: true }
         ],
@@ -520,7 +520,7 @@ const DECKS = {
           { t: "“I haven’t had time to learn it.”" },
           { t: "“I’m not sure what it can do.”" }
         ],
-        notes: "Blocky was already valuable — it ranked as the #3 most important feature in Block Builder. But a meaningful group of users still weren't using it, so we asked why. The survey answers were consistent: people didn't know what they could ask, or what Blocky could even do."
+        notes: "Blocky was already valuable, it ranked as the #3 most important feature in Block Builder. But a meaningful group of users still weren't using it, so we asked why. The survey answers were consistent: people didn't know what they could ask, or what Blocky could even do."
       },
       /* 04 — The real problem (annotated old design) */
       {
@@ -549,7 +549,7 @@ const DECKS = {
           { step: "02", title: "🚀 Get started", text: "Help new users know where to begin without having to learn how to prompt from scratch." },
           { step: "03", title: "📈 Scale", text: "A room that grows as Blocky gains more capabilities." }
         ],
-        notes: "Blocky was meant to become a much bigger entry point for AI workflows. So the opportunity had three levels: discover, get started, and scale — the same opportunity at increasing depth."
+        notes: "Blocky was meant to become a much bigger entry point for AI workflows. So the opportunity had three levels: discover, get started, and scale, the same opportunity at increasing depth."
       },
       /* 07a — Level 01: Discover */
       { layout: "divider", h: "Discover", notes: "" },
@@ -568,7 +568,7 @@ const DECKS = {
           IMG + "Blocky-discovery-exploration2.png"
         ],
         img: IMG + "Blocky-discovery-exploration.png",
-        notes: "I explored several directions for surfacing Blocky's capabilities — clicking steps through each one."
+        notes: "I explored several directions for surfacing Blocky's capabilities, clicking steps through each one."
       },
       /* 07a-ii — Discovery (final direction) */
       {
@@ -625,7 +625,7 @@ const DECKS = {
         h: "First idea: a guided wizard flow",
         mediaBg: "#F1EFEB",
         img: IMG + "blokcy-wizard-flow.png",
-        notes: "The first direction was a guided wizard flow that fills in missing context. It reduced back-and-forth, but a rigid wizard could make users dependent on the UI instead of understanding the agent — and it still didn't answer what Blocky could do."
+        notes: "The first direction was a guided wizard flow that fills in missing context. It reduced back-and-forth, but a rigid wizard could make users dependent on the UI instead of understanding the agent, and it still didn't answer what Blocky could do."
       },
       /* 08b — Wizard: faster but didn't teach prompting */
       {
@@ -702,7 +702,7 @@ const DECKS = {
         h: "Giving Blocky a personality",
         mediaBg: "#F8F7F4",
         img: IMG + "Blocky-icon.png",
-        notes: "I wanted Blocky to feel like more than a generic chatbot. The visual language uses purple, gradients, highlights, and expressive states, with the Blocky icon as the face of the agent — while still fitting inside the product."
+        notes: "I wanted Blocky to feel like more than a generic chatbot. The visual language uses purple, gradients, highlights, and expressive states, with the Blocky icon as the face of the agent, while still fitting inside the product."
       },
       /* 15 — Takeaways & learnings */
       {
@@ -712,7 +712,7 @@ const DECKS = {
           {
             t: "Takeaways",
             list: [
-              "Discoverability was the real problem — surfacing what Blocky could do moved adoption more than new features.",
+              "Discoverability was the real problem. Surfacing what Blocky could do moved adoption more than new features.",
               "Structured entry points made a growing agent easier to understand and to scale.",
               "Prototyping in Cursor + Claude Code let me test real interactions and align stakeholders early."
             ]
@@ -720,13 +720,13 @@ const DECKS = {
           {
             t: "Learnings",
             list: [
-              "For an AI agent, the interaction model matters as much as the model — teach users what to ask.",
+              "For an AI agent, the interaction model matters as much as the model. Teach users what to ask.",
               "Design for where the product is heading: an interface that scales as capabilities grow.",
               "Small, expressive personality choices build trust without feeling unprofessional."
             ]
           }
         ],
-        notes: "To close: the biggest takeaway was that discoverability, not capability, was the real problem. And the main learning — for an AI agent, the interaction model matters as much as the underlying model."
+        notes: "To close: the biggest takeaway was that discoverability, not capability, was the real problem. And the main learning, for an AI agent, the interaction model matters as much as the underlying model."
       },
       /* Thank you */
       {
@@ -751,7 +751,7 @@ delete DECKS.blocky;
 DECKS.figma = {
   id: "figma",
   kicker: "Figma · Product Builder, AI Insights",
-  name: "Intro — Katherine",
+  name: "Intro · Katherine",
   meta: "Personal introduction · ~3 min · 5 slides",
   thumb: IMG + "WF-New-IA-1.png",
   slides: [
@@ -787,12 +787,20 @@ DECKS.figma = {
       id: "fgExp",
       section: "about me",
       realMedia: true,
-      eyebrow: "Background and experiences",
+      eyebrow: "Experience",
       h: "From building internal tools to designing AI experiences",
       cards: [
-        { img: IMG + "UW-Capstone-Expo.jpg", focusTop: true, step: "UC Berkeley & UW", title: "Research background", text: "Cognitive Science at UC Berkeley, then Human-Centered Design & Engineering at UW." },
-        { img: IMG + "Block-Builder-UI.png", focusTop: true, frame: true, frameBg: "#8A47C4", step: "Wayfair", title: "Internal Platforms", text: "Led the end-to-end redesign of Block Builder, Wayfair's internal content platform." },
-        { img: IMG + "WF-Shop-with-AI.webp", focusTop: true, frame: true, frameBare: true, frameBg: "#5E5DB3", step: "Wayfair", title: "Discovery & Conversational Search AI", text: "Now designing AI-powered shopping and conversational search experiences." }
+        { img: IMG + "UW-Capstone-Expo.jpg", focusTop: true, step: "UC Berkeley & UW", title: "Research background", points: [
+          { emoji: "🔬", text: "Cognitive science and a master’s in HCI, where I learned qualitative and quantitative research methods." }
+        ] },
+        { img: IMG + "Block-Builder-UI.png", focusTop: true, frame: true, frameBg: "#8A47C4", step: "Wayfair", title: "Internal Platforms & AI Agent", points: [
+          { emoji: "🚀", text: "Led an internal platform redesign and shipped 20+ features." },
+          { emoji: "🤖", text: "Streamlined workflows and designed for broader AI agent adoption." }
+        ] },
+        { img: IMG + "WF-Shop-with-AI.webp", focusTop: true, frame: true, frameBare: true, frameBg: "#5E5DB3", step: "Wayfair", title: "Conversational Search AI", points: [
+          { emoji: "🛍️", text: "Lead design for Shop with AI, working with a cross-functional team." },
+          { emoji: "🧪", text: "Prototype in code and evaluate AI quality to improve the shopping experience." }
+        ] }
       ],
       notes: "Experience, as three columns · UC Berkeley (Cognitive Science) → UW (HCDE) · Wayfair Internal Platforms (Block Builder redesign) · Wayfair Discovery & Conversational Search AI."
     },
@@ -818,22 +826,49 @@ DECKS.figma = {
       id: "fg2",
       section: "about me",
       realMedia: true,
-      h: `Shared practices for building with AI`,
+      eyebrow: "Cross-functional collaboration with AI",
+      h: `Helping teams prototype faster and keep design quality high`,
       cards: [
-        { ph: "Evaluation example", title: "Agentic AI evaluation", points: [
+        { img: IMG + "wf-ai-evals.png", focusTopLeft: true, pad: "16px 16px 0", mediaBg: "#F4F4F5", step: "Wayfair", title: "AI Eval workflow", points: [
           { emoji: "🔍", text: "Evaluate AI responses with data scientists" },
           { emoji: "🎯", text: "Pinpoint gaps in the shopping experience" }
         ] },
-        { ph: "Prototype screenshot", title: "Vision prototyping", points: [
-          { emoji: "💻", text: "Build working prototypes in code" },
-          { emoji: "⏱️", text: "Help the team decide what to pursue" }
-        ] },
-        { ph: "Skill in use", title: "Design system skill", points: [
+        { img: IMG + "wf-ds-skill.png?v=2", focusTopLeft: true, pad: "16px 16px 0", mediaBg: "#F4F4F5", step: "Wayfair", title: "Reusable design system skill", points: [
           { emoji: "♻️", text: "Package Wayfair's design tokens in a skill" },
           { emoji: "🌱", text: "Give teammates a reusable way to prototype" }
+        ] },
+        { img: IMG + "figma-make-ios-poster.png", focusTopLeft: true, pad: "16px 16px 0", mediaBg: "#F4F4F5", step: "Wayfair", title: "Coded prototype", points: [
+          { emoji: "💻", text: "Build working prototypes in code" },
+          { emoji: "⏱️", text: "Help the team decide what to pursue" }
         ] }
       ],
-      notes: "Shared practices for building with AI · Agentic AI evaluation (evaluate AI responses with data scientists, pinpoint gaps in the shopping experience) · Vision prototyping (build working prototypes in code, help the team decide what to pursue) · Design system skill (package Wayfair's design tokens in a skill, give teammates a reusable way to prototype) · image placeholders to fill in."
+      notes: "Shared practices for building with AI · Agentic AI evaluation (evaluate AI responses with data scientists, pinpoint gaps in the shopping experience) · Design system skill (package Wayfair's design tokens in a skill, give teammates a reusable way to prototype) · Vision prototyping (build working prototypes in code, help the team decide what to pursue)."
+    },
+    /* 06 — Side projects (2-up cards) */
+    {
+      layout: "threeup",
+      counter: "06 / 29",
+      id: "fgSideProjects",
+      section: "about me",
+      realMedia: true,
+      wideMedia: true,
+      eyebrow: "Side projects",
+      h: `From idea to launch with AI`,
+      cards: [
+        { img: IMG + "EasySpotlight-plugin.webp", step: "Figma plugin", title: "EasySpotlight", text: "A Figma plugin that dims the canvas and spotlights the selected layer, so one element stands out for focused reviews and walkthroughs." },
+        { imgs: [IMG + "coffee-bags.webp", IMG + "coffee-map.webp"], mediaBg: "linear-gradient(145deg, #4A362B 0%, #3A2920 55%, #2C1F18 100%)", step: "Mobile web", title: "Coffee Bag Collection", text: "A mobile web app to log the coffee bags you've collected, save where you bought each one, and track your coffee journey over time." }
+      ],
+      notes: "Side projects · EasySpotlight (Figma plugin that spotlights a selected layer) · Coffee Bag Collection (mobile web app to log coffee bags, where you bought them, and your coffee journey)."
+    },
+    /* Project 1 — section cover */
+    {
+      layout: "overview",
+      id: "fgProject1Cover",
+      bgLight: "var(--indigo-50)",
+      tag: "Project 1",
+      h: `Internal CMS Project Overview`,
+      steps: ["Context & challenge", "Research & discovery", "Design & trade-offs", "Prototype to launch", "Impact"],
+      notes: "Section cover · opens Project 1 — the internal CMS (Block Builder) redesign overview · bottom row previews the five phases of the walkthrough."
     },
     /* ===== PROJECT OVERVIEW — Block Builder redesign walkthrough (same design language, placeholder images) ===== */
     /* 06 — Project title / cover */
@@ -841,12 +876,12 @@ DECKS.figma = {
       layout: "projectcover",
       counter: "06 / 29",
       id: "fg6",
-      h: `Redesigning Internal Platform Workspace`,
-      kicker: "Design-led project",
-      body: `Led the end-to-end redesign of Wayfair's internal content platform — from workflow research through a shipped three-panel workspace.`,
+      h: `Wayfair’s Biggest Internal CMS Overhaul to Increase AI Adoption`,
+      kicker: "Design-initiated project",
+      body: `I started this project after seeing where teams got stuck. As the solo designer, I shaped the product direction and led research, user testing, design, team buy-in, and launch.`,
       mediaBg: "#9743AF",
-      video: "../assets/videos/wayfair-core.webm",
-      notes: "Project title card · internal content platform redesign · design-led · impact figures are placeholders — confirm before presenting · opens the walkthrough."
+      img: IMG + "WF-Blocky-Agent-Full.webp",
+      notes: "Project title card · internal content platform redesign · design-led · impact figures are placeholders, confirm before presenting · opens the walkthrough."
     },
     /* 09b — Context: what Block Builder is (click to reveal → Wayfair.com) */
     {
@@ -868,19 +903,46 @@ DECKS.figma = {
       counter: "08 / 29",
       id: "fgWhy",
       section: "Wayfair Internal platform",
-      eyebrow: "Publishing at scale",
+      eyebrow: "Work at scale",
       eyebrowInBody: true,
       topLabel: true,
-      h: `Wayfair teams created 124K blocks in Block Builder in 2025`,
+      h: `Page creation was a major time investment`,
+      body: `A single page could include up to 30 blocks, such as banners and product carousels. Teams had to add and configure those blocks, including ones nested inside others.`,
       stats: [
-        { num: "497", label: "Admin users", bg: "#E8EEFB" },
-        { num: "966", label: "Pages built", sub: "Per year", bg: "#FBF3DC" },
+        { num: "500+", label: "Admin users", bg: "#E8EEFB" },
+        { num: "1k+", label: "Pages built", sub: "Per year", bg: "#FBF3DC" },
         { num: "124K", label: "Blocks created", sub: "In 2025", bg: "#F6E7DC" },
-        { num: "~68", label: "Flex page creation", sub: "Hours on average", bg: "#DFEDE1" }
+        { num: "~68", label: "Flex page creation", sub: "Hours on average", bg: "#F9DEDE" }
       ],
-      notes: "CONFIRM figures before presenting — 497 admin users · 966 pages built per year · 124K blocks created in 2025 · ~68 hours average to create a flex page."
+      notes: "CONFIRM figures before presenting, 500+ admin users · 1k+ pages built per year · 124K blocks created in 2025 · ~68 hours average to create a flex page."
     },
-    /* 10d — User feedback (chat bubbles) */
+    /* The challenge — framing question (centered, light-gray section) */
+    {
+      layout: "challenge",
+      id: "fgProblemStatement",
+      bgLight: "var(--indigo-50)",
+      tag: "The challenge",
+      h: `How could we help Wayfair teams spend less time building pages?`,
+      notes: "The challenge · framing question for the internal platform redesign · centered headline with a 'The challenge' chip above."
+    },
+    /* 08b — Original AI agent: low adoption + high drop-off */
+    {
+      layout: "impactsplit",
+      counter: "09 / 29",
+      id: "fgOldAgent",
+      section: "Wayfair Internal platform",
+      eyebrow: "After launch",
+      statsBottom: true,
+      bleed: true,
+      h: `Low AI adoption and high drop-off`,
+      media: { img: IMG + "WF-Blocky-Old.webp", bg: "#F4F4F5", cap: "Original AI agent interface", crop: "tr" },
+      metrics: [
+        { num: "10.7%", red: true, label: "of active users used the AI agent" },
+        { num: "50–67%", red: true, label: "Drop-off in the AI add-block flow within three months" }
+      ],
+      notes: "The original AI agent · only 10.7% of active users used it · 50–67% dropped off in the AI add-block flow within three months · motivates the redesign."
+    },
+    /* User feedback (chat bubbles) — moved under After launch */
     {
       layout: "mediasplit",
       counter: "09 / 29",
@@ -888,8 +950,8 @@ DECKS.figma = {
       section: "Wayfair Internal platform",
       eyebrow: "User feedback",
       eyebrowInBody: true,
-      h: `I kept hearing where users got stuck`,
-      body: `Across weekly user meetings and Slack, people flagged the same friction — they couldn't find Create New Block, drawers felt overloaded, and draft or test changes didn't show up when they tried to preview.`,
+      h: `I kept hearing users say the platform was hard to use`,
+      body: `In Slack and weekly meetings, users across different roles described different problems.`,
       media: { img: IMG + "wf-slack-feedback.svg?v=3", contain: true, bg: "#EDEDED", note: "Paraphrased from user feedback. Names are pseudonyms." },
       notes: "User feedback · paraphrased quotes (pseudonyms) from weekly user meetings and Slack · recurring friction: can't find Create New Block, drawers overload, draft child blocks not showing, test variation not previewing, duplicate scrollbars, wanting to compare child blocks side by side."
     },
@@ -901,31 +963,18 @@ DECKS.figma = {
       section: "Wayfair Internal platform",
       eyebrow: "Discovery",
       eyebrowInBody: true,
-      h: `Understanding where users got stuck in their workflows`,
-      body: `I ran workshops, audited real workflows, and ran card sorting to see how each role works and where they got stuck.`,
-      chipsImg: IMG + "vertical-role-chips.svg?v=1",
+      h: `Understanding how teams built pages with and without AI`,
+      chipsImg: IMG + "wf-role-chips-2line.svg?v=2",
+      chipsWide: true,
+      flow: [
+        { emoji: "👩🏻‍💼", label: "Manual editing", text: "I used workshops, workflow audits, and card sorting to see where teams got stuck building pages by hand." },
+        { icon: IMG + "blocky-ai.png", label: "AI-assisted editing", text: "I interviewed AI agent users to learn when they asked for help, where they got stuck, and why they dropped off." }
+      ],
       cards: [
         { img: IMG + "WF-Research-Workshop1.webp?v=1" },
         { img: IMG + "WF-Research-Workshop2.webp?v=1" }
       ],
-      notes: "User research · bento layout — left tall card, two stacked cards right · swap in photos/screens of workshops, workflow audits, card sorting, interviews · vertical role chips in the left column."
-    },
-    /* 13 — Research findings: workflows varied */
-    {
-      layout: "showcase",
-      counter: "11 / 29",
-      id: "fgNew1",
-      section: "Wayfair Internal platform",
-      eyebrow: "Research findings",
-      eyebrowInBody: true,
-      h: `Workflows varied across roles and even within the same role`,
-      chipsImg: IMG + "wf-role-chips.svg?v=3",
-      tightTop: true,
-      timeline: true,
-      timelineOpts: { editCols: [170, 523, 877] },
-      noHeader: true,
-      media: { reveal: true, img: IMG + "wf-workflows-pm.svg?v=4", revealImg: IMG + "wf-workflows-preview.svg?v=10", contain: true, bg: "#FFFFFF" },
-      notes: "Research findings · each PM took a different path (update a page via nested drawers / set up an A/B test via Experiments / set up targeting via Targeted Instances) but all converged on the same shared preview flow (Details ↔ Block Preview)."
+      notes: "User research · bento layout, left tall card, two stacked cards right · swap in photos/screens of workshops, workflow audits, card sorting, interviews · vertical role chips in the left column."
     },
     /* 11b — The problem: old layout interrupted the edit/check loop */
     {
@@ -933,55 +982,100 @@ DECKS.figma = {
       counter: "12 / 29",
       id: "fgProblemFlow",
       section: "Wayfair Internal platform",
-      eyebrow: "Workflow friction",
+      eyebrow: "Research findings · Manual workflow",
       eyebrowInBody: true,
-      chipsImg: IMG + "wf-role-chips-unselected.svg?v=1",
-      h: `Users had to scroll, open nested drawers, and switch views to get their work done`,
+      eyebrowEmoji: "👩🏻‍💼",
+      h: `Editing was already hard to navigate before AI`,
+      sub: `Example: Adding a banner block to a new page`,
       cols: [
-        { video: "../assets/videos/wf-problem1.webm", pos: "top right", step: "edit", branch: "edit-a", e: "↕️", cap: "Users had to remember where settings were and scroll back to them." },
-        { video: "../assets/videos/wf-problem2.webm", pos: "top right", zoom: 1.0, step: "edit", branch: "edit-b", e: "📦", cap: "Reaching a nested block meant opening drawers one by one." },
-        { pair: true, imgs: [IMG + "wf-review-change-1.svg", IMG + "wf-review-change-2.svg"], step: "review", e: "🔄", cap: "Users switched to Preview to check changes, then back to Settings to keep editing." }
+        { video: "../assets/videos/wf-problem1.webm", pos: "top right", step: "edit", branch: "edit-a", e: "↕️", title: "Excessive scrolling", cap: "Users spent time scrolling back to find the settings they needed." },
+        { video: "../assets/videos/wf-problem2.webm", pos: "top right", zoom: 1.0, step: "edit", branch: "edit-b", e: "📦", title: "Nested drawers", cap: "Users had to open several drawers to reach a nested block." },
+        { pair: true, imgs: [IMG + "wf-review-change-1.svg?v=2", IMG + "wf-review-change-2.svg?v=2"], step: "review", e: "🔄", title: "Repeated tab switching", cap: "Users switched tabs to check changes, then switched back to keep editing." }
       ],
       notes: "The problem · the old single-panel layout interrupted the edit→check loop · (1) scroll back to find settings, (2) open nested drawers one by one, (3) toggle Details↔Preview to review · journey: Start → While editing → Review changes → Publish · click a video to play it."
     },
-    /* 13b — Three-panel design (new vs old layout) */
+    /* 11c — The problem: AI-assisted workflow (placeholder duplicate) */
     {
-      layout: "threepanel",
-      counter: "13 / 29",
-      id: "fgThreePanel",
+      layout: "problemflow",
+      counter: "12 / 29",
+      id: "fgAIProblemFlow",
       section: "Wayfair Internal platform",
-      eyebrow: "Three-panel design",
+      eyebrow: "Research findings · AI-assisted workflow",
       eyebrowInBody: true,
-      h: `I redesigned the workspace so users could edit and preview side by side`,
-      newLabel: "New layout",
-      flows: [
-        { chip: "Product A", title: "Update a page" },
-        { chip: "Product B", title: "Set up an A/B test" },
-        { chip: "Product C", title: "Set up targeting" }
+      eyebrowIcon: IMG + "blocky-ai.png",
+      h: `AI assistance made editing even harder`,
+      sub: `Example: Adding a banner block to a new page`,
+      cols: [
+        { step: "edit", branch: "edit-a", e: "🔍", title: "AI agent button is hard to find", img: IMG + "wf-blocky-floating-button.png?v=5", pos: "left bottom", cap: "Blocky's small floating button was easy to miss in the bottom-left corner." },
+        { step: "edit", branch: "edit-b", e: "🚫", title: "Features become unavailable", img: IMG + "wf-blocky-open.png?v=1", cap: "While Blocky was open, users couldn't access other features." },
+        { step: "review", e: "🔄", title: "Repeated drawer toggling", imgs: [IMG + "wf-blocky-open.png?v=1", IMG + "wf-blocky-close.png?v=4"], auto: true, cap: "Users closed Blocky to check Preview, then reopened it to keep editing." }
       ],
-      oldLabel: "Old layout",
-      oldTitle: "One right-side panel<br>Switch views with a toggle",
-      imgs: [IMG + "WF-3panel-1.webp?v=1", IMG + "WF-3panel-2.webp?v=1", IMG + "WF-3panel-3.webp?v=1"],
-      notes: "Three-panel design · each role (Product A update a page / Product B A/B test / Product C targeting) gets navigation, editor, and preview side by side · click the image to step through: preview → details → nested block · text stays fixed, only the diagram cycles."
+      notes: "The problem (AI-assisted workflow) · placeholder slide · swap in screens/videos of the AI agent flow and write the real captions before presenting."
     },
-    /* 13c — Three-panel design (old layout: nested block / details / preview as separate panels) */
+    /* 11d — Research takeaway: both workflows converge on the same preview check */
     {
-      layout: "threepanel",
+      layout: "converge",
       counter: "13 / 29",
-      id: "fgThreePanelOld",
+      id: "fgConverge",
+      section: "Wayfair Internal platform",
+      eyebrow: "Research takeaway",
+      eyebrowInBody: true,
+      h: `Both workflows made it hard to see what changed`,
+      sub: `Example: Adding a banner block to a new page`,
+      branches: [
+        { emoji: "👩🏻‍💼", chip: "Manual", label: "Switch from Details to Preview" },
+        { icon: IMG + "blocky-ai.png", chip: "AI-assisted", label: "Close the Blocky drawer" }
+      ],
+      img: IMG + "wf-review-change-frame.svg?v=2",
+      frame: true,
+      mediaBg: "#FFFFFF",
+      notes: "Research takeaway · both the manual and AI-assisted workflows forced users to leave what they were doing to check changes, manual: switch from Details to Preview · AI-assisted: close the Blocky drawer · both converge on the shared Block Preview."
+    },
+    /* 13b — Three-panel design 1: dedicated Preview */
+    {
+      layout: "afterdesign",
+      counter: "14 / 29",
+      id: "fgAfterPreview",
       section: "Wayfair Internal platform",
       eyebrow: "Three-panel design",
-      eyebrowInBody: true,
-      h: `I redesigned the workspace so users could edit and preview side by side`,
-      newLabel: "New layout",
-      flows: [
-        { chip: "Product A", title: "Update a page" },
-        { chip: "Product B", title: "Set up an A/B test" },
-        { chip: "Product C", title: "Set up targeting" }
+      h: `Preview stays visible in both workflows`,
+      branches: [
+        { emoji: "👩🏻‍💼", chip: "Manual workflow" },
+        { icon: IMG + "blocky-ai.png", chip: "AI-assisted workflow" }
       ],
-      oldLabel: "Old layout",
-      imgs: [IMG + "WF-3panel-old.webp?v=1"],
-      notes: "Three-panel design (old layout) · same new three-panel workspace on top · the old layout is shown below as three disconnected panels — nested block drawer, details, and preview — that users had to jump between · fixed overlay text, static diagram."
+      img: IMG + "wf-after-preview.png?v=6",
+      img2: IMG + "wf-after-preview-closed.png?v=1",
+      afterLabel: "After · 3-panel layout",
+      beforeLabel: "Before · Shared right panel",
+      beforePain: "The preview was out of sight while editing.",
+      caps: [
+        "Users switched tabs to see the preview.",
+        "Users closed Blocky to see the preview."
+      ],
+      notes: "Three-panel design (1): the Preview now has its own dedicated panel on the right, so it stays visible in both the manual and AI-assisted workflows · before, users had to switch tabs (manual) or close Blocky (AI-assisted) just to see their changes."
+    },
+    /* 13c — Three-panel design 2: shared left panel */
+    {
+      layout: "afterdesign",
+      counter: "14 / 29",
+      id: "fgAfterFeatures",
+      section: "Wayfair Internal platform",
+      eyebrow: "Three-panel design",
+      h: `Details and Blocky share the left panel`,
+      branches: [
+        { emoji: "👩🏻‍💼", chip: "Manual workflow" },
+        { icon: IMG + "blocky-ai.png", chip: "AI-assisted workflow" }
+      ],
+      img: IMG + "wf-after-features.png?v=6",
+      imgs: [IMG + "wf-after-features.png?v=6", IMG + "wf-after-features-closed.png?v=2", IMG + "wf-after-all-closed.png?v=1"],
+      afterLabel: "After · 3-panel layout",
+      beforeLabel: "Before · Shared right panel",
+      beforePain: "Tools and features were hard to reach.",
+      caps: [
+        "Users scrolled and opened nested drawers to reach tools.",
+        "The Blocky drawer blocked access to other features."
+      ],
+      notes: "Three-panel design (2): Details (manual) and Blocky (AI-assisted) now share the same left panel, so the center editor and right preview stay put · before, reaching tools meant nested drawers (manual) and the Blocky drawer covered other features (AI-assisted)."
     },
     /* 16b — Proposed layout (duplicate of Project overview, new title) */
     {
@@ -989,8 +1083,11 @@ DECKS.figma = {
       counter: "14 / 29",
       id: "fgLayout",
       eyebrow: "Solution",
-      h: `The new three-panel workspace`,
-      media: { video: "../assets/videos/wf-features-demo.mp4", contain: true, bg: "#F4F4F5" },
+      h: `Manual workflow`,
+      topChip: { emoji: "👩🏻‍💼", chip: "Manual workflow" },
+      sub: "Add a feature while keeping Preview open.",
+      subInline: true,
+      media: { video: "../assets/videos/wf-features-demo.mp4", contain: true, bg: "#F4F4F5", pad: "40px 40px 0", round: true },
       timeline: true,
       timelineOpts: { editBg: null, reviewBg: null },
       notes: "Proposed the flexible three-panel layout · switch features on the left, edit in the middle, preview on the right · while the demo video plays, the 'While editing' and 'Review changes' steps pulse green together (editing and reviewing happen at once)."
@@ -1000,11 +1097,29 @@ DECKS.figma = {
       counter: "14 / 29",
       id: "fgLayout2",
       eyebrow: "Solution",
-      h: `The new three-panel workspace`,
-      media: { video: "../assets/videos/wf-preview-demo.mp4", contain: true, bg: "#F4F4F5" },
+      h: `Manual workflow`,
+      topChip: { emoji: "👩🏻‍💼", chip: "Manual workflow" },
+      sub: "Edit a block while keeping Preview open.",
+      subInline: true,
+      media: { video: "../assets/videos/wf-preview-demo.mp4", contain: true, bg: "#F4F4F5", pad: "40px 40px 0", round: true },
       timeline: true,
       timelineOpts: { editBg: null, reviewBg: null },
-      notes: "Proposed the flexible three-panel layout · switch features on the left, edit in the middle, preview on the right · while the demo video plays, the 'While editing' and 'Review changes' steps turn green together (editing and reviewing happen at once)."
+      notes: "Manual workflow (preview) · edit a block in the center while the Preview stays open on the right · while the demo video plays, the 'While editing' and 'Review changes' steps turn green together (editing and reviewing happen at once)."
+    },
+    /* AI-assisted workflow — same showcase layout, placeholder media (user will add the recording) */
+    {
+      layout: "showcase",
+      counter: "14 / 29",
+      id: "fgAIWorkflow",
+      eyebrow: "Solution",
+      h: `AI-assisted workflow`,
+      topChip: { icon: IMG + "blocky-ai.png", chip: "AI-assisted" },
+      sub: "Use Blocky while keeping Preview open.",
+      subInline: true,
+      media: { img: IMG + "wf-blocky-new-demo.png?v=1", fill: true, bg: "#F4F4F5", pad: "40px 40px 0", round: true },
+      timeline: true,
+      timelineOpts: { editBg: null, reviewBg: null, alwaysActive: true },
+      notes: "AI-assisted workflow · use Blocky (the AI agent) on the left while the Preview stays open on the right · 'While editing' and 'Review changes' shown green by default (editing and reviewing happen at once)."
     },
     /* NEW — inserted between 14 and 15 */
     {
@@ -1033,25 +1148,6 @@ DECKS.figma = {
       ],
       notes: "Three-panel relationship · the shipped three-panel workspace + our internal AI agent = an AI-driven platform · the agent slots into the same left/center/right flow."
     },
-    /* Current Blocky problem — adoption + workflow (title + two numbered columns) */
-    {
-      layout: "probsplit",
-      counter: "16 / 29",
-      id: "fgBlockyProblem",
-      section: "Wayfair Internal platform",
-      eyebrow: "AI adoption",
-      eyebrowInBody: true,
-      h: `Blocky's adoption and workflow challenges`,
-      left: { idx: "01", label: "Adoption", stat: "16%", cap: "of users used Blocky" },
-      right: {
-        idx: "02",
-        label: "Workflow",
-        h: "Opening Blocky covered Preview",
-        body: "Users couldn't see the preview while the agent was open.",
-        img: IMG + "WF-Blocky-Old.webp"
-      },
-      notes: "The current Blocky problem · adoption: only ~16% of users used Blocky · workflow: opening the Blocky agent covered the Preview panel, so users couldn't see their changes while the agent was open."
-    },
     /* Blocky agent in the real workspace (single-frame framepair) */
     {
       layout: "framepair",
@@ -1072,14 +1168,15 @@ DECKS.figma = {
       counter: "17 / 29",
       id: "fgProto",
       section: "Wayfair Internal platform",
-      h: `Showing the team how AI could fit into editing`,
-      body: `I used a code prototype to give the team and stakeholders a workflow they could react to.`,
+      h: `A working prototype brought the AI vision into the workspace`,
+      body: `I built the prototype in our codebase so the team could try Blocky in the three-panel workspace.`,
       points: [
-        "Ask the AI agent to create a block",
-        "See the agent respond",
-        "Check the result in the right-side preview"
+        "Ask Blocky to make a change",
+        "Keep editing while Blocky is open",
+        "Check the result in Preview without closing Blocky"
       ],
-      media: { video: "../assets/videos/wf-blocky-demo.mp4", contain: true, bg: "#EDEDED", pad: "20px 0 0" },
+      bleed: true,
+      media: { video: "../assets/videos/wf-blocky-demo.mp4", contain: true, bg: "#EDEDED", pad: "32px 24px", speed: 1.2 },
       notes: "Code prototype · gave the team and stakeholders a workflow to react to · ask the AI agent to create a block → see it respond → check the result in the right-side preview · Blocky demo recording."
     },
     /* NEW — buy-in quote + outcome, inserted after the prototype */
@@ -1101,10 +1198,127 @@ DECKS.figma = {
       },
       notes: "Securing team buy-in · the director's reaction to the prototype moved the redesign from roadmap to engineering planning · PM put it on the September roadmap, then we took it to engineering to estimate and sequence the work."
     },
-    /* NEW — MVP vs post-MVP rollout plan */
+    /* NEW — collaborating with engineering to scope MVP vs post-MVP (board) */
+    {
+      layout: "mediasplit",
+      counter: "19 / 29",
+      id: "fgScopeBoard",
+      section: "Wayfair Internal platform",
+      refPanel: true,
+      h: `Scoping the release with engineering`,
+      body: `I walked through the designs with engineering and we split the work together.`,
+      points: [
+        "Grouped the work into an MVP to ship first",
+        "Deferred Auto-Save and MiniTree to post-MVP",
+        "Aligned on scope before engineering estimated the work"
+      ],
+      media: { imgs: [IMG + "wf-scope-board.png?v=1", IMG + "wf-planning-doc.webp?v=2"] },
+      notes: "Collaborating with engineering to scope the release · we walked through the designs together and split the work into an MVP (ship first) and post-MVP follow-ups (Auto-Save, MiniTree) · the board is shown as a reference for how we grouped and sequenced the work with the team."
+    },
+    /* Section cover — Solution */
+    {
+      layout: "divider",
+      id: "fgSolutionCover",
+      bgLight: "var(--indigo-50)",
+      center: true,
+      h: "Solution",
+      notes: "Section cover · opens the Solution walkthrough."
+    },
+    /* Solution — project overview (moved under the scope board) */
+    {
+      layout: "showcase",
+      id: "fgPov",
+      eyebrow: "Project overview",
+      h: `Edit and preview side by side`,
+      titleChip: { emoji: "👩🏻‍💼", chip: "Manual workflow" },
+      media: { img: IMG + "WF-IA.png", fill: true, bg: "#F4F4F5" },
+      caps: [
+        { pos: "Left", label: "Switch features" },
+        { pos: "Center", label: "Edit the page" },
+        { pos: "Right", label: "Preview changes" }
+      ],
+      notes: "Solo designer · led research + design · shipped with my PM and engineers in two phases. · Walk the three panels: switch features on the left, edit in the middle, preview on the right."
+    },
+    /* Solution — AI-assisted workflow (Blocky agent) */
+    {
+      layout: "showcase",
+      id: "fgPovAI",
+      eyebrow: "Project overview",
+      h: `Switch seamlessly from manual editing to AI assistance`,
+      titleChip: { icon: IMG + "blocky-ai.png", chip: "AI-assisted workflow" },
+      media: { img: IMG + "wf-blocky-new-demo.png", fill: true, bg: "#F4F4F5" },
+      caps: [
+        { pos: "Left", label: "Blocky AI agent" },
+        { pos: "Center", label: "Edit the page" },
+        { pos: "Right", label: "Preview changes" }
+      ],
+      notes: "Solution (AI-assisted workflow) · same three-panel workspace, now with the Blocky AI agent on the left · ask Blocky in the left panel, edit in the center, preview on the right."
+    },
+    /* 20 — Impact (big numbers) */
+    {
+      layout: "statcols",
+      counter: "22 / 29",
+      id: "fgImpact",
+      section: "Wayfair Internal platform",
+      h: `Impact`,
+      cards: [
+        { num: "68h", num2: "→ 1h", green: true, numRed: true, lead: "Average time to build a Flex page" },
+        { num: "10.7%", num2: "→ 40–50%", green: true, numRed: true, lead: "Share of active users who used the AI agent" },
+        { num: "50–67%", num2: "→ 21–28%", green: true, numRed: true, lead: "Drop-off when adding a block with AI" }
+      ],
+      notes: "Impact (big numbers) · Flex page build time dropped from ~68 hours to ~1 hour (~98% less) · AI agent adoption rose from 10.7% to over 40% of active users · drop-off in the AI add-block flow fell from 50–67% to 21–28% (cut by roughly half) · these mirror the earlier adoption / drop-off slide · CONFIRM exact figures before presenting."
+    },
+    /* 20b — Impact (supporting visuals) */
+    {
+      layout: "showcase",
+      counter: "22 / 29",
+      id: "fgImpactVisual",
+      section: "Wayfair Internal platform",
+      eyebrowInBody: true,
+      eyebrow: "Impact",
+      h: `What users said after launch`,
+      media: { img: IMG + "WF-user-feedback.png", fill: true, bg: "#F4F4F5" },
+      notes: "Impact · supporting visuals · user feedback after launch (satisfaction up 8.6 points, 59.4 → 68.0; Blocky among the top-3 most-used features) · more screenshots to be added here."
+    },
+    /* 22 — Appendix (divider) */
+    {
+      layout: "divider",
+      counter: "23 / 29",
+      id: "fgAppendix",
+      section: "Wayfair Internal platform",
+      h: "Appendix",
+      notes: "Appendix divider · supplementary slides follow."
+    },
+    /* Appendix — Solution 1: workflows a clearer home (text left, video right) */
+    {
+      layout: "mediasplit",
+      counter: "20 / 29",
+      id: "fgSolution1",
+      section: "Wayfair Internal platform",
+      reverse: true,
+      eyebrow: "Solution",
+      eyebrowInBody: true,
+      h: `Gave different workflows a clearer home.`,
+      media: { video: "../assets/videos/wf-solution1.webm", cropTL: true, zoom: "135%", bg: "#F4F4F5" },
+      notes: "Solution · each workflow gets a clearer home in the workspace."
+    },
+    /* Appendix — Solution 2: deep hierarchies easier to navigate (video left, text right) */
+    {
+      layout: "mediasplit",
+      counter: "21 / 29",
+      id: "fgSolution2",
+      section: "Wayfair Internal platform",
+      reverse: true,
+      eyebrow: "Solution",
+      eyebrowInBody: true,
+      h: `Made deep hierarchies easier to navigate.`,
+      media: { video: "../assets/videos/wf-solution2.webm", cropTL: true, zoom: "135%", bg: "#F4F4F5" },
+      notes: "Solution · navigating deep / nested hierarchies is faster and clearer."
+    },
+    /* Appendix — MVP vs post-MVP rollout plan (moved to appendix) */
     {
       layout: "phasesplit",
-      counter: "19 / 29",
+      counter: "23 / 29",
       id: "fgRollout",
       section: "Wayfair Internal platform",
       noHeader: true,
@@ -1128,69 +1342,61 @@ DECKS.figma = {
       },
       notes: "Rollout plan · ship the three-panel workspace first as the MVP · build direct navigation to nested blocks in a later phase · phased so users have time to adjust without holding up the launch."
     },
-    /* 17 — Solution 1: workflows a clearer home (text left, video right) */
+    /* Appendix — Research findings: workflows varied */
     {
-      layout: "mediasplit",
-      counter: "20 / 29",
-      id: "fgSolution1",
-      section: "Wayfair Internal platform",
-      reverse: true,
-      eyebrow: "Solution",
-      eyebrowInBody: true,
-      h: `Gave different workflows a clearer home.`,
-      media: { video: "../assets/videos/wf-solution1.webm", cropTL: true, zoom: "135%", bg: "#F4F4F5" },
-      notes: "Solution · each workflow gets a clearer home in the workspace."
-    },
-    /* 18 — Solution 2: deep hierarchies easier to navigate (video left, text right) */
-    {
-      layout: "mediasplit",
-      counter: "21 / 29",
-      id: "fgSolution2",
-      section: "Wayfair Internal platform",
-      reverse: true,
-      eyebrow: "Solution",
-      eyebrowInBody: true,
-      h: `Made deep hierarchies easier to navigate.`,
-      media: { video: "../assets/videos/wf-solution2.webm", cropTL: true, zoom: "135%", bg: "#F4F4F5" },
-      notes: "Solution · navigating deep / nested hierarchies is faster and clearer."
-    },
-    /* 20 — Impact (result / stats) */
-    {
-      layout: "impactsplit",
-      counter: "22 / 29",
-      id: "fgImpact",
-      section: "Wayfair Internal platform",
-      h: `Impact`,
-      media: { img: IMG + "WF-user-feedback.png", bg: "#F4F4F5" },
-      metrics: [
-        { num: "9%", up: true, green: true, label: "User satisfaction", sub: "by 8.6 points, from 59.4 to 68.0." },
-        { num: "Top 3", label: "Blocky ranked among the most-used features" },
-        { num: "~68h → 1h", label: "Time to create a Flex page", sub: "About 98% less time." }
-      ],
-      notes: "Impact · user satisfaction up 8.6 points (59.4 → 68.0) · Flex page build time dropped from ~68 hours to ~1 hour (~98% less) · Blocky became a top-3 most-used feature · CONFIRM exact figures before presenting."
-    },
-    /* 22 — Appendix (divider) */
-    {
-      layout: "divider",
+      layout: "showcase",
       counter: "23 / 29",
-      id: "fgAppendix",
+      id: "fgNew1",
       section: "Wayfair Internal platform",
-      h: "Appendix",
-      notes: "Appendix divider · supplementary slides follow."
-    },
-    /* Appendix — The old editing flow */
-    {
-      layout: "gallery",
-      counter: "24 / 29",
-      id: "fgOldflow",
-      eyebrow: "The problem",
+      eyebrow: "Research findings",
       eyebrowInBody: true,
-      h: `Finding features and reaching nested blocks slowed users down`,
-      cards: [
-        { cap: "Find a feature — scrolling the long right column", img: IMG + "wf-old-layout-example-presentation.png", contain: true },
-        { cap: "Switch blocks — opening drawers to reach a nested block", video: "../assets/videos/wf-problem2.webm", pad: "20px 0 0 20px", pos: "top right", bg: "#F4F4F5" }
+      h: `Workflows varied across roles and even within the same role`,
+      chipsImg: IMG + "wf-role-chips.svg?v=3",
+      tightTop: true,
+      timeline: true,
+      timelineOpts: { editCols: [170, 523, 877] },
+      noHeader: true,
+      media: { reveal: true, img: IMG + "wf-workflows-pm.svg?v=4", revealImg: IMG + "wf-workflows-preview.svg?v=10", contain: true, bg: "#FFFFFF" },
+      notes: "Research findings · each PM took a different path (update a page via nested drawers / set up an A/B test via Experiments / set up targeting via Targeted Instances) but all converged on the same shared preview flow (Details ↔ Block Preview)."
+    },
+    /* Appendix — Three-panel design (new vs old layout) */
+    {
+      layout: "threepanel",
+      counter: "23 / 29",
+      id: "fgThreePanel",
+      section: "Wayfair Internal platform",
+      eyebrow: "Three-panel design",
+      eyebrowInBody: true,
+      h: `I redesigned the workspace so users could edit and preview side by side`,
+      newLabel: "New layout",
+      flows: [
+        { chip: "Product A", title: "Update a page" },
+        { chip: "Product B", title: "Set up an A/B test" },
+        { chip: "Product C", title: "Set up targeting" }
       ],
-      notes: "~300 internal users build pages, set targeting, run experiments · templates gave a starting point · this is where they still got stuck editing · reuse the same page/task on the redesigned-flow and nested-block slides."
+      oldLabel: "Old layout",
+      oldTitle: "One right-side panel<br>Switch views with a toggle",
+      imgs: [IMG + "WF-3panel-1.webp?v=1", IMG + "WF-3panel-2.webp?v=1", IMG + "WF-3panel-3.webp?v=1"],
+      notes: "Three-panel design · each role (Product A update a page / Product B A/B test / Product C targeting) gets navigation, editor, and preview side by side · click the image to step through: preview → details → nested block · text stays fixed, only the diagram cycles."
+    },
+    /* Appendix — Three-panel design (old layout: nested block / details / preview as separate panels) */
+    {
+      layout: "threepanel",
+      counter: "23 / 29",
+      id: "fgThreePanelOld",
+      section: "Wayfair Internal platform",
+      eyebrow: "Three-panel design",
+      eyebrowInBody: true,
+      h: `I redesigned the workspace so users could edit and preview side by side`,
+      newLabel: "New layout",
+      flows: [
+        { chip: "Product A", title: "Update a page" },
+        { chip: "Product B", title: "Set up an A/B test" },
+        { chip: "Product C", title: "Set up targeting" }
+      ],
+      oldLabel: "Old layout",
+      imgs: [IMG + "WF-3panel-old.webp?v=1"],
+      notes: "Three-panel design (old layout) · same new three-panel workspace on top · the old layout is shown below as three disconnected panels, nested block drawer, details, and preview, that users had to jump between · fixed overlay text, static diagram."
     },
     /* 12 — What I learned */
     {
@@ -1215,37 +1421,22 @@ DECKS.figma = {
           img: IMG + "WF-old-bb.PNG",
           label: "The old editor",
           pts: [
-            `<strong class="cmp-term">Information overload</strong> — fields, blocks, and versions all loaded on one scrolling page`,
-            `<strong class="cmp-term">Poor grouping</strong> — related controls weren't visually connected`,
-            `<strong class="cmp-term">Ambiguous home</strong> — no fixed place to navigate from or get re-oriented`
+            `<strong class="cmp-term">Information overload</strong>: fields, blocks, and versions all loaded on one scrolling page`,
+            `<strong class="cmp-term">Poor grouping</strong>: related controls weren't visually connected`,
+            `<strong class="cmp-term">Ambiguous home</strong>: no fixed place to navigate from or get re-oriented`
           ]
         },
         {
           img: IMG + "WF-IA.png",
           label: "The three-panel redesign",
           pts: [
-            `<strong class="cmp-term cmp-term--fix">One job per panel</strong> — navigate, edit, and preview are separated`,
-            `<strong class="cmp-term cmp-term--fix">Clear grouping</strong> — each task lives in its own space`,
-            `<strong class="cmp-term cmp-term--fix">A stable home</strong> — the Block Tree is always there to move around`
+            `<strong class="cmp-term cmp-term--fix">One job per panel</strong>: navigate, edit, and preview are separated`,
+            `<strong class="cmp-term cmp-term--fix">Clear grouping</strong>: each task lives in its own space`,
+            `<strong class="cmp-term cmp-term--fix">A stable home</strong>: the Block Tree is always there to move around`
           ]
         }
       ],
       notes: "Framed against UI Tenets & Traps: the old single-page editor hit information overload, poor grouping, and an ambiguous home · the three-panel workspace gives each job its own panel and keeps the Block Tree as a stable anchor to navigate and reorient."
-    },
-    /* 09 — Project overview */
-    {
-      layout: "showcase",
-      counter: "27 / 29",
-      id: "fgPov",
-      eyebrow: "Project overview",
-      h: `I led the redesign of Wayfair's internal platform and helped ship a three-panel workspace.`,
-      media: { img: IMG + "WF-IA.png", fill: true, bg: "#F4F4F5" },
-      caps: [
-        { pos: "Left", label: "Switch features" },
-        { pos: "Center", label: "Edit the page" },
-        { pos: "Right", label: "Preview changes" }
-      ],
-      notes: "Solo designer · led research + design · shipped with my PM and engineers in two phases. · Walk the three panels: switch features on the left, edit in the middle, preview on the right."
     },
     /* 13b — How I shaped the direction (process: understand / explore / prototype) */
     {
@@ -1466,7 +1657,7 @@ function pfTimelineSVG(opts) {
         <g class="pf-conn" data-step="edit" stroke="${LN}" ${cg}><path d="M367.5 20 V46 M367.5 76 V102"/>${dot(367.5)}</g>
         <g class="pf-conn" data-step="review" stroke="${LN}" ${cg}><path d="M905 -20 V46 M905 76 V102"/>${dot(905)}</g>`;
   const vb = simple ? (editCols ? "0 -14 1120 134" : "0 40 1120 78") : "0 -20 1120 140";
-  return `<svg class="pf-tl" viewBox="${vb}" preserveAspectRatio="xMidYMin meet" font-family="Inter, Arial, sans-serif">
+  return `<svg class="pf-tl${opts && opts.alwaysActive ? " is-tl-active" : ""}" viewBox="${vb}" preserveAspectRatio="xMidYMin meet" font-family="Inter, Arial, sans-serif">
         <line x1="2" y1="102" x2="1104" y2="102" stroke="${LN}" stroke-width="1.5"/>
         <polygon points="1114,102 1103,96.5 1103,107.5" fill="${LN}"/>
         <path d="M45 76 V102" stroke="${LN}" stroke-width="1.5" fill="none" stroke-linecap="round"/>
@@ -1571,11 +1762,25 @@ function slideInnerHTML(s) {
     case "impact":
       return `${s.eyebrow ? `<p class="s-eyebrow">${esc(s.eyebrow)}</p>` : ""}
         <h2 class="s-h2${s.titleSm ? " s-h2--sm" : ""}${s.titleFull ? " s-h2--full" : ""}">${esc(s.h)}</h2>
-        <div class="impact-grid">
+        <div class="impact-grid${s.cols3 ? " impact-grid--three" : ""}">
           ${(s.cards || []).map(c => `<div class="impact-card">
-            <div class="impact-num">${esc(c.num)}${c.unit ? `<span class="impact-unit">${esc(c.unit)}</span>` : ""}</div>
+            <div class="impact-num${c.green ? " impact-num--green" : ""}">${esc(c.num)}${c.unit ? `<span class="impact-unit">${esc(c.unit)}</span>` : ""}</div>
             ${c.lead ? `<p class="impact-lead">${esc(c.lead)}</p>` : ""}
             ${c.sub ? `<p class="impact-sub">${esc(c.sub)}</p>` : ""}
+          </div>`).join("")}
+        </div>`;
+
+    case "statcols":
+      return `${s.counter ? `<span class="slide-counter">${esc(s.counter)}</span>` : ""}
+        ${s.eyebrow ? `<p class="s-eyebrow">${esc(s.eyebrow)}</p>` : ""}
+        ${s.h ? `<h2 class="s-h2${s.titleSm ? " s-h2--sm" : ""}${s.titleFull ? " s-h2--full" : ""}">${esc(s.h)}</h2>` : ""}
+        <div class="stcols">
+          ${(s.cards || []).map(c => `<div class="stcol">
+            <p class="stcol__desc">${esc(c.lead)}</p>
+            <div class="stcol__btm">
+              <div class="stcol__num${c.green ? " stcol__num--green" : ""}">${c.numRed ? `<span class="stcol__num--red">${esc(c.num)}</span>` : esc(c.num)}${c.num2 ? `<br>${esc(c.num2)}` : ""}</div>
+              ${c.sub ? `<p class="stcol__sub">${esc(c.sub)}</p>` : ""}
+            </div>
           </div>`).join("")}
         </div>`;
 
@@ -1969,7 +2174,9 @@ function slideInnerHTML(s) {
       const hasMedia = s.cards.some(c => c.img || c.video || c.ph);
       const cardMedia = (c) => c.video
         ? `<video autoplay loop muted playsinline><source src="${c.video}.webm" type="video/webm"><source src="${c.video}.mp4" type="video/mp4"></video>`
-        : c.ph
+        : c.imgs
+          ? c.imgs.map(src => `<img src="${src}" alt="">`).join("")
+          : c.ph
           ? `<span class="tcard__ph-lbl">${esc(c.ph)}</span>`
           : s.realMedia
             ? `<img src="${c.img}" alt="">`
@@ -1977,12 +2184,12 @@ function slideInnerHTML(s) {
       return `${s.eyebrow ? `<p class="s-eyebrow">${esc(s.eyebrow)}</p>` : ""}
         <h2 class="s-h2">${esc(s.h)}</h2>
         ${s.body ? `<p class="s-body s-body--wide${s.bodyOneLine ? " s-body--oneline" : ""}" style="margin-top:12px">${esc(s.body)}</p>` : ""}
-        <div class="tu-grid${hasMedia ? "" : " tu-grid--text"}${s.cards.length === 2 ? " tu-grid--2" : ""}${s.cardBuild ? " tu-grid--build" : ""}">
+        <div class="tu-grid${hasMedia ? "" : " tu-grid--text"}${s.cards.length === 2 ? " tu-grid--2" : ""}${s.wideMedia ? " tu-grid--wide" : ""}${s.cardBuild ? " tu-grid--build" : ""}">
           ${s.cards.map((c, ci) => `<div class="tcard${c.dim ? " tcard--dim" : ""}"${s.cardBuild ? ` data-card-idx="${ci}"` : ""}>
-            ${(c.img || c.video || c.ph) ? `<div class="tcard__media${c.contain ? " tcard__media--contain" : ""}${c.focusTop ? " tcard__media--top" : ""}${c.frame ? " tcard__media--frame" : ""}${c.frameBare ? " tcard__media--bare" : ""}${c.ph ? " tcard__media--ph" : ""}"${c.frame && c.frameBg ? ` style="background:${c.frameBg}"` : ""}>${c.frame && !c.frameBare ? `<div class="dframe"><div class="dframe__bar"><i></i><i></i><i></i></div><div class="dframe__view">${cardMedia(c)}</div></div>` : cardMedia(c)}</div>` : ""}
+            ${(c.img || c.video || c.ph || c.imgs) ? `<div class="tcard__media${c.contain ? " tcard__media--contain" : ""}${c.focusTop ? " tcard__media--top" : ""}${c.focusTopLeft ? " tcard__media--topleft" : ""}${c.frame ? " tcard__media--frame" : ""}${c.frameBare ? " tcard__media--bare" : ""}${c.ph ? " tcard__media--ph" : ""}${c.imgs ? " tcard__media--imgs" : ""}"${((c.mediaBg || (c.frame && c.frameBg)) || c.pad) ? ` style="${c.mediaBg ? `background:${c.mediaBg};` : (c.frame && c.frameBg ? `background:${c.frameBg};` : "")}${c.pad ? `padding:${c.pad};` : ""}"` : ""}>${c.frame && !c.frameBare ? `<div class="dframe"><div class="dframe__bar"><i></i><i></i><i></i></div><div class="dframe__view">${cardMedia(c)}</div></div>` : cardMedia(c)}</div>` : ""}
             ${c.step ? `<p class="tcard__step">${esc(c.step)}</p>` : ""}
             ${c.title ? `<h3 class="tcard__title">${esc(c.title)}</h3>` : ""}
-            ${c.text ? `<p class="tcard__text">${esc(c.text)}</p>` : ""}
+            ${c.text ? `<p class="tcard__text">${Array.isArray(c.text) ? c.text.map(esc).join("<br>") : esc(c.text)}</p>` : ""}
             ${c.points ? `<ul class="tcard__pts">${c.points.map(p => `<li><span class="tcard__pt-emoji" aria-hidden="true">${p.emoji}</span><span>${esc(p.text)}</span></li>`).join("")}</ul>` : ""}
           </div>`).join("")}
         </div>
@@ -2199,12 +2406,14 @@ function slideInnerHTML(s) {
       const m = s.media || {};
       const cropStyle = m.cropTL ? ` style="width:${m.zoom || "130%"};height:${m.zoom || "130%"}"` : "";
       const inner = m.video
-        ? `<video src="${m.video}" autoplay loop muted playsinline${cropStyle}></video>`
+        ? `<video src="${m.video}" autoplay loop muted playsinline${m.speed ? ` data-speed="${m.speed}"` : ""}${cropStyle}></video>`
+        : m.imgs
+        ? m.imgs.map(src => `<img src="${src}" alt="">`).join("")
         : m.img
         ? `<img src="${m.img}" alt=""${cropStyle}>`
         : `<span class="ph-tag">${esc(m.tag || "FILL IN")}</span><span class="ph-box__txt">${esc(m.txt || "")}</span>`;
       return `${s.counter ? `<span class="slide-counter">${esc(s.counter)}</span>` : ""}
-        <div class="ms${s.reverse ? " ms--reverse" : ""}">
+        <div class="ms${s.reverse ? " ms--reverse" : ""}${s.bleed ? " ms--bleed" : ""}${s.refImg ? " ms--refimg" : ""}${s.refPanel ? " ms--refpanel" : ""}">
           <div class="ms__media${m.contain ? " ms__media--contain" : ""}${m.cropTL ? " ms__media--croptl" : ""}"${(m.bg || m.pad) ? ` style="${m.bg ? `background:${m.bg};` : ""}${m.pad ? `padding:${m.pad};` : ""}"` : ""}>${inner}${m.note ? `<p class="ms__note">${esc(m.note)}</p>` : ""}</div>
           <div class="ms__text">
             ${s.eyebrowInBody && s.eyebrow ? `<p class="s-eyebrow">${esc(s.eyebrow)}</p>` : ""}
@@ -2278,7 +2487,8 @@ function slideInnerHTML(s) {
             ${s.eyebrowInBody && s.eyebrow ? `<p class="s-eyebrow">${esc(s.eyebrow)}</p>` : ""}
             <h2 class="intro-h">${s.h}</h2>
             ${s.body ? `<p class="bento__body">${s.body}</p>` : ""}
-            ${s.chipsImg ? `<img class="bento__chips" src="${s.chipsImg}" alt="">` : ""}
+            ${s.chipsImg ? `<img class="bento__chips${s.chipsWide ? " bento__chips--wide" : ""}" src="${s.chipsImg}" alt="">` : ""}
+            ${s.flow ? `<div class="bento__flow">${s.flow.map(f => `<div class="bento__flowitem"><p class="bento__flowlabel">${f.icon ? `<img class="bento__flowicon" src="${f.icon}" alt="">` : `<span class="bento__flowemoji" aria-hidden="true">${f.emoji}</span>`}${esc(f.label)}</p><p class="bento__flowtext">${esc(f.text)}</p></div>`).join("")}</div>` : ""}
           </div>
           <div class="bento__grid${stack ? " bento__grid--stack" : ""}">${cards}</div>
         </div>`;
@@ -2288,18 +2498,20 @@ function slideInnerHTML(s) {
       const arrow = `<svg class="imp__arrow" width="0.62em" height="0.62em" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21V4M5 11l7-7 7 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
       const metrics = (s.metrics || []).map(m =>
         `<div class="imp__stat">
-          <span class="imp__num${m.green ? " imp__num--green" : ""}">${esc(m.num)}${m.up ? arrow : ""}</span>
+          ${m.top ? `<span class="imp__top">${esc(m.top)}</span>` : ""}
+          <span class="imp__num${m.green ? " imp__num--green" : ""}${m.red ? " imp__num--red" : ""}">${esc(m.num)}${m.up ? arrow : ""}</span>
           <span class="imp__lbl">${esc(m.label)}</span>
           ${m.sub ? `<span class="imp__sub">${esc(m.sub)}</span>` : ""}
         </div>`
       ).join("");
       const m = s.media || {};
       return `${s.counter ? `<span class="slide-counter">${esc(s.counter)}</span>` : ""}
-        <div class="imp">
-          <div class="imp__media"${m.bg ? ` style="background:${m.bg}"` : ""}>${m.img ? `<img src="${m.img}" alt="">` : `<span class="ph-tag">FILL IN</span>`}</div>
+        <div class="imp${s.bleed ? " imp--bleed" : ""}">
+          <div class="imp__media${m.cap ? " imp__media--cap" : ""}${m.crop ? " imp__media--crop imp__media--crop-" + m.crop : ""}"${m.bg ? ` style="background:${m.bg}"` : ""}>${m.img ? `<img src="${m.img}" alt="">` : `<span class="ph-tag">FILL IN</span>`}${m.cap ? `<p class="imp__cap">${esc(m.cap)}</p>` : ""}</div>
           <div class="imp__right">
-            <h2 class="imp__title">${s.h}</h2>
-            <div class="imp__stats">${metrics}</div>
+            ${s.eyebrow ? `<p class="s-eyebrow">${esc(s.eyebrow)}</p>` : ""}
+            ${s.h ? `<h2 class="imp__title">${s.h}</h2>` : ""}
+            <div class="imp__stats${s.statsBottom ? " imp__stats--bottom" : ""}">${metrics}</div>
           </div>
         </div>`;
     }
@@ -2434,7 +2646,24 @@ function slideInnerHTML(s) {
     }
 
     case "divider":
-      return `<div class="divider"><span class="divider__label${s.sm ? " divider__label--sm" : ""}">${esc(s.h)}</span>${s.sub ? `<span class="divider__sub">${esc(s.sub)}</span>` : ""}</div>`;
+      return `<div class="divider${s.center ? " divider--center" : ""}"><span class="divider__label${s.sm ? " divider__label--sm" : ""}">${esc(s.h)}</span>${s.sub ? `<span class="divider__sub">${esc(s.sub)}</span>` : ""}</div>`;
+
+    case "challenge":
+      return `<div class="ch-center">
+          ${s.tag ? `<span class="ch-chip">${esc(s.tag)}</span>` : ""}
+          <h2 class="ch-title">${s.h}</h2>
+        </div>${s.steps ? `<div class="ch-steps">${s.steps.map((t, i) => `<span class="ch-step"><span class="ch-step__n">${i + 1}</span>${esc(t)}</span>`).join("")}</div>` : ""}`;
+
+    case "overview":
+      return `<div class="ovw">
+          <div class="ovw__head">
+            <h2 class="ovw__title">${s.h}</h2>
+            ${s.tag ? `<span class="ch-chip ovw__chip">${esc(s.tag)}</span>` : ""}
+          </div>
+          <div class="ovw__rows">
+            ${(s.steps || []).map((t, i) => `<div class="ovw__row"><span class="ovw__num">${String(i + 1).padStart(2, "0")}</span><span class="ovw__text">${esc(t)}</span></div>`).join("")}
+          </div>
+        </div>`;
 
     case "blank":
       return "";
@@ -2504,36 +2733,104 @@ function slideInnerHTML(s) {
           const vid = `<div class="pf-vid${c.fit ? " pf-vid--fit" : ""} js-video-toggle"${c.step ? ` data-step="${c.step}"` : ""}${c.branch ? ` data-branch="${c.branch}"` : ""} title="Click to play"><video src="${c.video}" muted loop playsinline preload="metadata"${vstyle}></video><span class="pf-vid__play" aria-hidden="true"></span></div>`;
           frame = win(vid);
         } else if (c.imgs) {
-          const anim = `<div class="pf-anim js-anim-toggle"${c.step ? ` data-step="${c.step}"` : ""} title="Click to play"><img class="pf-anim__a" src="${c.imgs[0]}" alt=""><img class="pf-anim__b" src="${c.imgs[1]}" alt=""><span class="pf-vid__play" aria-hidden="true"></span></div>`;
+          const auto = c.auto;
+          const anim = `<div class="pf-anim${auto ? " pf-anim--auto" : ""} js-anim-toggle"${c.step ? ` data-step="${c.step}"` : ""} title="Click to play"><img class="pf-anim__a" src="${c.imgs[0]}" alt=""><img class="pf-anim__b" src="${c.imgs[1]}" alt=""><span class="pf-vid__play" aria-hidden="true"></span></div>`;
           frame = win(anim, "pf-win__body--switch");
+        } else if (c.img) {
+          const simg = `<div class="pf-static js-static-toggle"${c.step ? ` data-step="${c.step}"` : ""}${c.branch ? ` data-branch="${c.branch}"` : ""} title="Click to highlight"><img class="pf-img" src="${c.img}" alt=""${c.pos ? ` style="object-position:${c.pos}"` : ""}></div>`;
+          frame = win(simg, "pf-win__body--img");
         } else {
           frame = win(`<span class="ph-tag">FILL IN</span>`);
         }
-        return `<div class="pf-col">${frame}<p class="pf-cap"><span class="pf-cap__e">${c.e || ""}</span><span class="pf-cap__t">${esc(c.cap || "")}</span></p></div>`;
+        const cap = c.title
+          ? `<div class="pf-cap pf-cap--titled"><p class="pf-cap__head">${c.e ? `<span class="pf-cap__e">${c.e}</span>` : ""}<span class="pf-cap__title">${esc(c.title)}</span></p><p class="pf-cap__t">${esc(c.cap || "")}</p></div>`
+          : `<p class="pf-cap"><span class="pf-cap__e">${c.e || ""}</span><span class="pf-cap__t">${esc(c.cap || "")}</span></p>`;
+        return `<div class="pf-col">${frame}${cap}</div>`;
       }).join("");
       const timeline = pfTimelineSVG();
       return `${s.counter ? `<span class="slide-counter">${esc(s.counter)}</span>` : ""}
-        ${s.eyebrowInBody && s.eyebrow ? `<p class="s-eyebrow">${esc(s.eyebrow)}</p>` : ""}
+        ${s.eyebrowInBody && s.eyebrow ? `<p class="s-eyebrow s-eyebrow--marked">${(() => {
+          const mark = s.eyebrowIcon ? `<img class="chip-img" src="${s.eyebrowIcon}" alt="">` : s.eyebrowEmoji ? `<span class="chip-emoji" aria-hidden="true">${s.eyebrowEmoji}</span>` : "";
+          const p = s.eyebrow.split(" · ");
+          if (p.length < 2) return mark ? `<span class="jf__chip">${mark}<span>${esc(s.eyebrow)}</span></span>` : esc(s.eyebrow);
+          const last = p[p.length - 1];
+          const variant = /ai-assisted/i.test(last) ? " jf__chip--ai" : /manual/i.test(last) ? " jf__chip--manual" : "";
+          return `<span>${esc(p.slice(0, -1).join(" · "))} ·</span><span class="jf__chip${variant}">${mark}<span>${esc(last)}</span></span>`;
+        })()}</p>` : ""}
         <h2 class="intro-h">${s.h}</h2>
+        ${s.sub ? `<p class="pf-sub">${esc(s.sub)}</p>` : ""}
         ${s.chipsImg ? `<img class="role-chips-img" src="${s.chipsImg}" alt="">` : ""}
         <div class="pf-cols">${cols}</div>
         <div class="pf-flow">${timeline}</div>`;
     }
 
+    case "converge": {
+      const rows = (s.branches || []).map(b =>
+        `<div class="cv__row"><span class="jf__chip${/ai-assisted/i.test(b.chip) ? " jf__chip--ai" : /manual/i.test(b.chip) ? " jf__chip--manual" : ""}">${b.icon ? `<img class="chip-img" src="${b.icon}" alt="">` : `<span class="chip-emoji" aria-hidden="true">${b.emoji}</span>`}${esc(b.chip)}</span><span class="cv__label">${esc(b.label)}</span></div>`
+      ).join("");
+      const conn = `<svg class="cv__conn" viewBox="0 0 200 280" fill="none" aria-hidden="true">
+        <path d="M2 58 H130 M0 222 H130 M130 58 V222 M130 140 H190" stroke="#C9CBD3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <polygon points="198,140 186,133.5 186,146.5" fill="#C9CBD3"/>
+      </svg>`;
+      const tl = pfTimelineSVG(Object.assign({ simple: true, editBg: null, reviewBg: "#B42318" }, s.timelineOpts));
+      return `${s.counter ? `<span class="slide-counter">${esc(s.counter)}</span>` : ""}
+        ${s.eyebrowInBody && s.eyebrow ? `<p class="s-eyebrow">${esc(s.eyebrow)}</p>` : ""}
+        <h2 class="intro-h">${s.h}</h2>
+        ${s.sub ? `<p class="pf-sub">${esc(s.sub)}</p>` : ""}
+        <div class="cv">
+          <div class="cv__branches">
+            <div class="cv__rows">${rows}</div>
+            ${conn}
+          </div>
+          <div class="cv__media${s.frame ? " cv__media--framed" : ""}"${!s.frame && s.mediaBg ? ` style="background:${s.mediaBg}"` : ""}>${s.frame
+            ? `<div class="pf-win cv__frame"><div class="pf-win__bar"><span class="pf-dot pf-dot--r"></span><span class="pf-dot pf-dot--y"></span><span class="pf-dot pf-dot--g"></span></div><div class="pf-win__body cv__frameview">${s.img ? `<img src="${s.img}" alt="">` : `<span class="ph-tag">FILL IN</span>`}</div></div>`
+            : (s.img ? `<img src="${s.img}" alt="">` : `<span class="ph-tag">FILL IN</span>`)}</div>
+        </div>
+        <div class="pf-flow pf-flow--showcase">${tl}</div>`;
+    }
+
+    case "afterdesign": {
+      const chip = (b) => `<span class="jf__chip${/ai-assisted/i.test(b.chip) ? " jf__chip--ai" : /manual/i.test(b.chip) ? " jf__chip--manual" : ""}">${b.icon ? `<img class="chip-img" src="${b.icon}" alt="">` : `<span class="chip-emoji" aria-hidden="true">${b.emoji}</span>`}${esc(b.chip)}</span>`;
+      const b = s.branches || [];
+      const caps = s.caps || [];
+      return `${s.counter ? `<span class="slide-counter">${esc(s.counter)}</span>` : ""}
+        <div class="ad2">
+          <div class="ad2__text">
+            ${s.eyebrow ? `<p class="s-eyebrow">${esc(s.eyebrow)}</p>` : ""}
+            <h2 class="ad2__title">${s.h}</h2>
+          </div>
+          <div class="ad2__right">
+            <div class="ad__cols">
+              ${s.beforeLabel ? `<p class="ad__col">${esc(s.beforeLabel)}</p>` : "<span></span>"}
+              ${s.afterLabel ? `<p class="ad__col">${esc(s.afterLabel)}</p>` : "<span></span>"}
+            </div>
+            <div class="ad__media"${s.mediaBg ? ` style="background:${s.mediaBg}"` : ""}>${s.imgs ? `<img class="js-toggle-seq" src="${s.imgs[0]}" data-seq='${JSON.stringify(s.imgs)}' alt="" title="Click to switch" style="cursor:pointer">` : s.img2 ? `<img class="js-toggle-img" src="${s.img}" data-a="${s.img}" data-b="${s.img2}" alt="" title="Click to switch" style="cursor:pointer">` : s.img ? `<img src="${s.img}" alt="">` : `<span class="ph-tag">FILL IN</span>`}${caps[0] ? `<p class="ad__cap ad__cap--r1">${esc(caps[0])}</p>` : ""}${caps[1] ? `<p class="ad__cap ad__cap--r2">${esc(caps[1])}</p>` : ""}</div>
+            <div class="ad__rowmark ad__rowmark--top">${b[0] ? chip(b[0]) : ""}</div>
+            <div class="ad__rowmark ad__rowmark--btm">${b[1] ? chip(b[1]) : ""}</div>
+          </div>
+        </div>`;
+    }
+
     case "showcase": {
       const m = s.media || {};
       const a = s.aside;
-      const media = `<div class="showcase-media${m.contain ? " showcase-media--contain" : ""}${m.fill ? " showcase-media--fill" : ""}${m.left ? " showcase-media--left" : ""}"${(m.bg || m.pad) ? ` style="${m.bg ? `background:${m.bg};` : ""}${m.pad ? `padding:${m.pad};` : ""}"` : ""}>${m.reveal ? `<div class="wf-reveal js-slide-reveal" title="Click to switch"><div class="wf-reveal__track"><div class="wf-reveal__panel"><img class="wf-reveal__pm" src="${m.img}" alt=""></div><div class="wf-reveal__panel"><img class="wf-reveal__preview" src="${m.revealImg}" alt=""></div></div></div>` : m.video ? `<div class="sc-vid js-video-toggle" title="Click to play"><video src="${m.video}" muted loop playsinline preload="metadata"></video><span class="pf-vid__play" aria-hidden="true"></span></div>` : m.imgs ? `<img class="js-cycle-img" src="${m.imgs[0]}" data-srcs="${m.imgs.join("||")}" data-i="0" alt="" title="Click to switch" style="cursor:pointer">` : (m.img2 && m.dissolve) ? `<div class="sc-dissolve js-slide-reveal" title="Click to reveal"><img class="sc-dissolve__a" src="${m.img}" alt=""><img class="sc-dissolve__b" src="${m.img2}" alt=""></div>` : m.img2 ? `<img class="js-toggle-img" src="${m.img}" data-a="${m.img}" data-b="${m.img2}" alt="" title="Click to switch" style="cursor:pointer">` : m.img ? `<img src="${m.img}" alt="">` : `<span class="ph-tag${/confirm/i.test(m.tag || "") ? " ph-tag--confirm" : ""}">${esc(m.tag || "FILL IN")}</span><span class="ph-box__txt">${esc(m.txt || "")}</span>`}</div>`;
+      const media = `<div class="showcase-media${m.contain ? " showcase-media--contain" : ""}${m.fill ? " showcase-media--fill" : ""}${m.left ? " showcase-media--left" : ""}${m.round ? " showcase-media--round" : ""}"${(m.bg || m.pad) ? ` style="${m.bg ? `background:${m.bg};` : ""}${m.pad ? `padding:${m.pad};` : ""}"` : ""}>${m.reveal ? `<div class="wf-reveal js-slide-reveal" title="Click to switch"><div class="wf-reveal__track"><div class="wf-reveal__panel"><img class="wf-reveal__pm" src="${m.img}" alt=""></div><div class="wf-reveal__panel"><img class="wf-reveal__preview" src="${m.revealImg}" alt=""></div></div></div>` : m.video ? `<div class="sc-vid js-video-toggle" title="Click to play"><video src="${m.video}" muted loop playsinline preload="metadata"></video><span class="pf-vid__play" aria-hidden="true"></span></div>` : m.imgs ? `<img class="js-cycle-img" src="${m.imgs[0]}" data-srcs="${m.imgs.join("||")}" data-i="0" alt="" title="Click to switch" style="cursor:pointer">` : (m.img2 && m.dissolve) ? `<div class="sc-dissolve js-slide-reveal" title="Click to reveal"><img class="sc-dissolve__a" src="${m.img}" alt=""><img class="sc-dissolve__b" src="${m.img2}" alt=""></div>` : m.img2 ? `<img class="js-toggle-img" src="${m.img}" data-a="${m.img}" data-b="${m.img2}" alt="" title="Click to switch" style="cursor:pointer">` : m.img ? `<img src="${m.img}" alt="">` : `<span class="ph-tag${/confirm/i.test(m.tag || "") ? " ph-tag--confirm" : ""}">${esc(m.tag || "FILL IN")}</span><span class="ph-box__txt">${esc(m.txt || "")}</span>`}</div>`;
       const aside = a ? `<div class="showcase-aside">
             ${a.tag ? `<span class="ph-tag${/confirm/i.test(a.tag) ? " ph-tag--confirm" : ""}">${esc(a.tag)}</span>` : ""}
             ${a.h ? `<p class="showcase-aside__h">${esc(a.h)}</p>` : ""}
             ${a.body ? `<p class="showcase-aside__b">${esc(a.body)}</p>` : ""}
             ${a.link ? `<span class="showcase-aside__link">${esc(a.link)}</span>` : ""}
           </div>` : "";
+      const tc = s.topChip;
+      const topChipHtml = tc ? `<span class="showcase-topchip jf__chip${/ai-assisted/i.test(tc.chip) ? " jf__chip--ai" : /manual/i.test(tc.chip) ? " jf__chip--manual" : ""}">${tc.icon ? `<img class="chip-img" src="${tc.icon}" alt="">` : `<span class="chip-emoji" aria-hidden="true">${tc.emoji}</span>`}${esc(tc.chip)}</span>` : "";
+      const titc = s.titleChip;
+      const titleChipHtml = titc ? `<span class="jf__chip${/ai-assisted/i.test(titc.chip) ? " jf__chip--ai" : /manual/i.test(titc.chip) ? " jf__chip--manual" : ""}">${titc.icon ? `<img class="chip-img" src="${titc.icon}" alt="">` : titc.emoji ? `<span class="chip-emoji" aria-hidden="true">${titc.emoji}</span>` : ""}${esc(titc.chip)}</span>` : "";
+      const titleHtml = `<h2 class="intro-h">${s.h}${s.subInline && s.sub ? ` <span class="intro-h__insub">${s.sub}</span>` : ""}</h2>`;
       return `${s.counter ? `<span class="slide-counter">${esc(s.counter)}</span>` : ""}
+        ${topChipHtml}
         ${s.eyebrowInBody && s.eyebrow ? `<p class="s-eyebrow">${esc(s.eyebrow)}</p>` : ""}
-        <h2 class="intro-h">${s.h}</h2>
-        ${s.sub ? `<p class="showcase-sub${s.subBlack ? " showcase-sub--black" : ""}">${s.sub}</p>` : ""}
+        ${titleChipHtml ? `<div class="showcase-titlerow">${titleHtml}${titleChipHtml}</div>` : titleHtml}
+        ${s.sub && !s.subInline ? `<p class="showcase-sub${s.subBlack ? " showcase-sub--black" : ""}${s.subSmall ? " showcase-sub--sm" : ""}">${s.sub}</p>` : ""}
         ${s.chipsImg ? `<img class="role-chips-img" src="${s.chipsImg}" alt="">` : ""}
         <div class="showcase-row${a ? "" : " showcase-row--solo"}">${media}${aside}</div>
         ${s.mediaCaps ? `<div class="media-caps">${s.mediaCaps.map(c => `<span>${esc(c)}</span>`).join("")}</div>` : ""}
@@ -3162,6 +3459,16 @@ function renderRail() {
     wrap.className = "thumb__stage-wrap";
     const railScale = (railEl.clientWidth - 24 - 4) / 1280;
     mountScaled(wrap, buildSlideEl(s), Math.max(0.05, railScale));
+    // Thumbnails are for navigation only — keep their videos from decoding in the
+    // background (dozens looping at once starve the screen-share/camera encoder).
+    wrap.querySelectorAll("video").forEach(v => {
+      v.removeAttribute("autoplay");
+      v.removeAttribute("loop");
+      v.autoplay = false;
+      v.loop = false;
+      v.preload = "none";
+      try { v.pause(); } catch (e) {}
+    });
     t.innerHTML = `<span class="thumb__num">${visibleNumber(i)}</span>
       <span class="thumb__skip-badge">Skipped</span>
       <span class="thumb__cmt-dot"${getComments(i).length ? "" : " hidden"} title="Has comments"></span>`;
@@ -3694,7 +4001,7 @@ function pfSyncStep(mediaEl) {
   const step = mediaEl.dataset.step;
   if (step) {
     // chip + shared connector: active if any media of this step is playing
-    const anyPlaying = [...slide.querySelectorAll('.pf-vid[data-step="' + step + '"], .pf-anim[data-step="' + step + '"]')].some(pfIsPlaying);
+    const anyPlaying = [...slide.querySelectorAll('.pf-vid[data-step="' + step + '"], .pf-anim[data-step="' + step + '"], .pf-static[data-step="' + step + '"]')].some(pfIsPlaying);
     const chip = slide.querySelector('.pf-chip[data-step="' + step + '"]');
     if (chip) chip.classList.toggle("is-active", anyPlaying);
     const conn = slide.querySelector('.pf-conn[data-step="' + step + '"]');
@@ -3723,6 +4030,13 @@ document.addEventListener("click", (e) => {
   if (!at || at.closest(".nav-rail")) return;
   at.classList.toggle("is-playing");
   pfSyncStep(at);
+});
+/* click a static image column → toggle its journey step highlight */
+document.addEventListener("click", (e) => {
+  const st = e.target.closest(".js-static-toggle");
+  if (!st || st.closest(".nav-rail")) return;
+  st.classList.toggle("is-playing");
+  pfSyncStep(st);
 });
 document.addEventListener("keydown", (e) => {
   if (e.key !== "Enter" && e.key !== " ") return;
@@ -3761,7 +4075,7 @@ async function toDataURL(url) {
 const strip = (t) => esc(t).replace(/<[^>]+>/g, "");
 
 async function exportPptx() {
-  if (typeof PptxGenJS === "undefined") { toast("Export library didn't load — check your connection."); return; }
+  if (typeof PptxGenJS === "undefined") { toast("Export library didn't load, check your connection."); return; }
   toast("Building .pptx…");
   const p = new PptxGenJS();
   p.defineLayout({ name: "W", width: 13.333, height: 7.5 });
@@ -3821,7 +4135,7 @@ async function exportPptx() {
         (c.list || []).forEach(t => lines.push({ text: strip(t), options: { bullet: { code: "2022" } } }));
       });
       (s.cards || []).forEach(c => {
-        lines.push({ text: strip(c.step) + (c.title ? " — " + strip(c.title) : ""), options: { bold: true } });
+        lines.push({ text: strip(c.step) + (c.title ? ": " + strip(c.title) : ""), options: { bold: true } });
         if (c.text) lines.push({ text: strip(c.text) });
       });
       lines.forEach((l, k) => { l.options = Object.assign({ breakLine: true, paraSpaceAfter: 6 }, l.options || {}); });
