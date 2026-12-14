@@ -808,7 +808,7 @@ DECKS.figma = {
           { emoji: "👥", text: "Built for 500+ PMs, engineers, and designers" },
           { emoji: "🎨", text: "Keeps prototypes on brand" }
         ] },
-        { img: IMG + "figma-make-ios-poster.webp", focusTopLeft: true, pad: "16px 16px 0", mediaBg: "#F4F4F5", step: "Wayfair", title: "Coded prototype", points: [
+        { img: IMG + "figma-make-ios-poster.webp?v=2", focusTopLeft: true, pad: "16px 16px 0", mediaBg: "#F4F4F5", step: "Wayfair", title: "Coded prototype", points: [
           { emoji: "📱", text: "Wayfair's first iOS template in Figma Make" },
           { emoji: "⏱️", text: "Helps designers prototype faster" }
         ] }
@@ -909,7 +909,7 @@ DECKS.figma = {
       media: { img: IMG + "WF-Blocky-Old.webp", bg: "#F4F4F5", cap: "Original AI agent interface", crop: "tr" },
       metrics: [
         { num: "10.7%", red: true, label: "of active users used the AI agent" },
-        { num: "50–67%", red: true, label: "Drop-off in the AI add-block flow within three months" }
+        { num: "50–67%", red: true, label: "Drop-off in the add-block flow within three months" }
       ],
       notes: "The original AI agent · only 10.7% of active users used it · 50–67% dropped off in the AI add-block flow within three months · motivates the redesign."
     },
@@ -1242,7 +1242,7 @@ DECKS.figma = {
       cards: [
         { num: "68h", num2: "→ 1h", green: true, numRed: true, lead: "Average time to build a Flex page" },
         { num: "10.7%", num2: "→ 40–50%", green: true, numRed: true, lead: "Share of active users who used the AI agent" },
-        { num: "50–67%", num2: "→ 21–28%", green: true, numRed: true, lead: "Drop-off when adding a block with AI" }
+        { num: "50–67%", num2: "→ 21–28%", green: true, numRed: true, lead: "Drop-off when adding a block" }
       ],
       notes: "Impact (big numbers) · Flex page build time dropped from ~68 hours to ~1 hour (~98% less) · AI agent adoption rose from 10.7% to over 40% of active users · drop-off in the AI add-block flow fell from 50–67% to 21–28% (cut by roughly half) · these mirror the earlier adoption / drop-off slide · CONFIRM exact figures before presenting."
     },
