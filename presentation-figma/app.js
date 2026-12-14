@@ -62,7 +62,7 @@ const DECKS = {
         realMedia: true,
         mediaFull: true,
         h: "Wayfair is a leading home e-commerce platform, serving <span class=\"hl-mark\">5.8M</span> visits daily and generating <span class=\"hl-mark\">~$13B</span> in annual gross revenue.",
-        img: IMG + "wayfair.png",
+        img: IMG + "wayfair.webp",
         notes: ""
       },
       /* 02 — What is Block Builder */
@@ -77,7 +77,7 @@ const DECKS = {
         step0Cap: "BLOCK BUILDER BEFORE THE REDESIGN",
         h: "Block Builder is an internal CMS used by 7 job roles across 50+ teams, powering 95% of storefront traffic across Wayfair.com.",
         hDim: "powering 95% of storefront traffic across Wayfair.com.",
-        imgStep0: IMG + "Block-Builder-UI.png",
+        imgStep0: IMG + "Block-Builder-UI.webp",
         imgStep0Bg: "#F1EFEB",
         img: IMG + "what-is-bb-nobackground.png",
         caps: [
@@ -94,7 +94,7 @@ const DECKS = {
         eyebrow: "THE CHALLENGE",
         h: "One platform. 7 job roles. Very different jobs.",
         hDim: "Very different jobs.",
-        img: IMG + "Block-Builder-UI.png",
+        img: IMG + "Block-Builder-UI.webp",
         platformLabel: "One shared platform",
         rows: [
           { role: "Product", job: "A/B Testing & Experiments", c: "gray", icon: "flask" },
@@ -205,8 +205,8 @@ const DECKS = {
         bodyOneLine: true,
         cardBuild: true,
         cards: [
-          { img: IMG + "WF-Design-Expolration2.png", focusTop: true, title: "01 · UNDERSTAND", text: "Existing workflows + user interviews + workshop" },
-          { img: IMG + "WF-competitive-research.png", title: "02 · EXPLORE", text: "Industry design patterns" },
+          { img: IMG + "WF-Design-Expolration2.webp", focusTop: true, title: "01 · UNDERSTAND", text: "Existing workflows + user interviews + workshop" },
+          { img: IMG + "WF-competitive-research.webp", title: "02 · EXPLORE", text: "Industry design patterns" },
           { video: "../assets/videos/WF-direction3-problema", contain: true, title: "03 · PROTOTYPE", text: "Test ideas + align with the team" }
         ],
         notes: "Given the constraints, I focused on three things. First, exploring different ways to simplify navigation. Second, learning from how other complex products handle dense workflows. And third, validating early by prototyping and aligning with PM, EM, and engineering on what we could actually ship."
@@ -364,7 +364,7 @@ const DECKS = {
       /* Three core jobs (media + columns) — moved after Solution B */
       {
         layout: "mediacols",
-        img: IMG + "WF-IA.png",
+        img: IMG + "WF-IA.webp",
         cols: [
           { t: "Left: Features" },
           { t: "Center: Main work" },
@@ -426,7 +426,7 @@ const DECKS = {
         titleFull: true,
         h: "I explored three directions, each with a different trade-off.",
         dirs: [
-          { label: "Direction 1", name: "Dashboard", a: true, b: false, img: IMG + "WF-Design-Expolration2.png", tradeoff: "Added platform complexity" },
+          { label: "Direction 1", name: "Dashboard", a: true, b: false, img: IMG + "WF-Design-Expolration2.webp", tradeoff: "Added platform complexity" },
           { label: "Direction 2", name: "Add a menu for navigation", a: false, b: true, img: IMG + "WF-exploration2.png", tradeoff: "Improved navigation without changing the workspace structure" },
           { label: "Direction 3", name: "3 Panel", a: true, b: "partial", img: IMG + "WF-exploration3.png", tradeoff: "Better structure, hierarchy still needed refinement" }
         ],
@@ -446,8 +446,8 @@ const DECKS = {
         big: true,
         eyebrow: "THE SOLUTION",
         h: "A workspace built around how people work",
-        left: { label: "Before", img: IMG + "WF-old-bb.PNG", toggle: { img: IMG + "WF-Old-IA.png" } },
-        right: { label: "After", img: IMG + "WF-IA.png", toggle: { videoPlain: "../assets/videos/wf-new-ia" } },
+        left: { label: "Before", img: IMG + "WF-old-bb.webp", toggle: { img: IMG + "WF-Old-IA.png" } },
+        right: { label: "After", img: IMG + "WF-IA.webp", toggle: { videoPlain: "../assets/videos/wf-new-ia" } },
         notes: ""
       },
       /* Appendix — Validation (moved here, after the appendix section) */
@@ -766,20 +766,6 @@ DECKS.figma = {
       greet: "Hello Noam \u{1F44B}",
       notes: "~15s · name + what I build · land \"tools for internal teams + AI experiences for shoppers\" · warm, short · \"Hello Noam\" greeting top-left, cursor by the name."
     },
-    /* 01b — Agenda (chapters) */
-    {
-      layout: "chapters",
-      counter: "02 / 29",
-      id: "fgAgenda",
-      section: "about me",
-      h: `agenda.`,
-      items: [
-        { name: "about me.", desc: "Experience, how I think, and how I work." },
-        { name: "the work.", desc: "Internal Platform Redesign" },
-        { name: "the final pitch.", desc: "Why Figma, and what I'd bring." }
-      ],
-      notes: "Agenda · 3 chapters: about me → the work (Internal Platform Redesign) → the final pitch"
-    },
     /* 03 — Experience (interactive: click a row to swap the image) */
     {
       layout: "threeup",
@@ -790,10 +776,10 @@ DECKS.figma = {
       eyebrow: "Experience",
       h: "From building internal tools to designing AI experiences",
       cards: [
-        { img: IMG + "UW-Capstone-Expo.jpg", focusTop: true, step: "UC Berkeley & UW", title: "Research background", points: [
+        { img: IMG + "UW-Capstone-Expo.webp", focusTop: true, step: "UC Berkeley & UW", title: "Research background", points: [
           { emoji: "🔬", text: "Cognitive science and a master’s in HCI, where I learned qualitative and quantitative research methods." }
         ] },
-        { img: IMG + "Block-Builder-UI.png", focusTop: true, frame: true, frameBg: "#8A47C4", step: "Wayfair", title: "Internal Platforms & AI Agent", points: [
+        { img: IMG + "Block-Builder-UI.webp", focusTop: true, frame: true, frameBg: "#8A47C4", step: "Wayfair", title: "Internal Platforms & AI Agent", points: [
           { emoji: "🚀", text: "Led an internal platform redesign and shipped 20+ features." },
           { emoji: "🤖", text: "Streamlined workflows and designed for broader AI agent adoption." }
         ] },
@@ -803,21 +789,6 @@ DECKS.figma = {
         ] }
       ],
       notes: "Experience, as three columns · UC Berkeley (Cognitive Science) → UW (HCDE) · Wayfair Internal Platforms (Block Builder redesign) · Wayfair Discovery & Conversational Search AI."
-    },
-    /* 04 — How I work & think (principles, 2×2) */
-    {
-      layout: "principles",
-      counter: "04 / 29",
-      id: "fgPrinciples",
-      section: "about me",
-      h: `How I work & think as a Product Builder`,
-      items: [
-        { name: "Finding clarity", icon: IMG + "icon-finding-clarity.webp", desc: "I look at how people work and where they get stuck. That helps me figure out what to solve first." },
-        { name: "Thinking in systems", icon: IMG + "icon-thinking-in-systems.webp", desc: "I look at how workflows, features, and constraints fit together. That shapes what I change in the design." },
-        { name: "Prototyping to think", icon: IMG + "icon-prototyping-to-think.webp", desc: "I prototype in code to explore ideas early. It helps me see what works and gives the team something to try." },
-        { name: "Building with AI", icon: IMG + "icon-building-with-ai.webp", desc: "I use AI to turn ideas into working prototypes and tools. I test what it builds before I share or ship it." }
-      ],
-      notes: "How I work & think · 4 principles: finding clarity · thinking in systems · prototyping to think · building with AI"
     },
     /* 05 — What I've built with AI (3-up cards) */
     {
@@ -829,17 +800,17 @@ DECKS.figma = {
       eyebrow: "Cross-functional collaboration with AI",
       h: `Helping teams prototype faster and keep design quality high`,
       cards: [
-        { img: IMG + "wf-ai-evals.png", focusTopLeft: true, pad: "16px 16px 0", mediaBg: "#F4F4F5", step: "Wayfair", title: "AI Eval workflow", points: [
-          { emoji: "🔍", text: "Evaluate AI responses with data scientists" },
-          { emoji: "🎯", text: "Pinpoint gaps in the shopping experience" }
+        { img: IMG + "wf-ai-evals.webp", focusTopLeft: true, pad: "16px 16px 0", mediaBg: "#F4F4F5", step: "Wayfair", title: "AI Eval workflow", points: [
+          { emoji: "🔍", text: "Check AI response and design quality" },
+          { emoji: "🎯", text: "Speed up design QA" }
         ] },
-        { img: IMG + "wf-ds-skill.png?v=2", focusTopLeft: true, pad: "16px 16px 0", mediaBg: "#F4F4F5", step: "Wayfair", title: "Reusable design system skill", points: [
-          { emoji: "♻️", text: "Package Wayfair's design tokens in a skill" },
-          { emoji: "🌱", text: "Give teammates a reusable way to prototype" }
+        { img: IMG + "wf-ds-skill.webp?v=2", focusTopLeft: true, pad: "16px 16px 0", mediaBg: "#F4F4F5", step: "Wayfair", title: "Reusable design system skills plugin", points: [
+          { emoji: "👥", text: "Built for 500+ PMs, engineers, and designers" },
+          { emoji: "🎨", text: "Keeps prototypes on brand" }
         ] },
-        { img: IMG + "figma-make-ios-poster.png", focusTopLeft: true, pad: "16px 16px 0", mediaBg: "#F4F4F5", step: "Wayfair", title: "Coded prototype", points: [
-          { emoji: "💻", text: "Build working prototypes in code" },
-          { emoji: "⏱️", text: "Help the team decide what to pursue" }
+        { img: IMG + "figma-make-ios-poster.webp", focusTopLeft: true, pad: "16px 16px 0", mediaBg: "#F4F4F5", step: "Wayfair", title: "Coded prototype", points: [
+          { emoji: "📱", text: "Wayfair's first iOS template in Figma Make" },
+          { emoji: "⏱️", text: "Helps designers prototype faster" }
         ] }
       ],
       notes: "Shared practices for building with AI · Agentic AI evaluation (evaluate AI responses with data scientists, pinpoint gaps in the shopping experience) · Design system skill (package Wayfair's design tokens in a skill, give teammates a reusable way to prototype) · Vision prototyping (build working prototypes in code, help the team decide what to pursue)."
@@ -867,7 +838,7 @@ DECKS.figma = {
       bgLight: "var(--indigo-50)",
       tag: "Project 1",
       h: `Internal CMS Project Overview`,
-      steps: ["Context & challenge", "Research & discovery", "Design & trade-offs", "Prototype to launch", "Impact"],
+      steps: ["Context & challenge", "Research findings", "Design solution", "Buy-in & launch", "Impact"],
       notes: "Section cover · opens Project 1 — the internal CMS (Block Builder) redesign overview · bottom row previews the five phases of the walkthrough."
     },
     /* ===== PROJECT OVERVIEW — Block Builder redesign walkthrough (same design language, placeholder images) ===== */
@@ -876,7 +847,7 @@ DECKS.figma = {
       layout: "projectcover",
       counter: "06 / 29",
       id: "fg6",
-      h: `Wayfair’s Biggest Internal CMS Overhaul to Increase AI Adoption`,
+      h: `Largest UI overhaul of Wayfair’s internal CMS to integrate AI into teams’ existing workflows`,
       kicker: "Design-initiated project",
       body: `I started this project after seeing where teams got stuck. As the solo designer, I shaped the product direction and led research, user testing, design, team buy-in, and launch.`,
       mediaBg: "#9743AF",
@@ -892,8 +863,8 @@ DECKS.figma = {
       h: `Block Builder is an internal CMS used by 7 job roles across 50+ teams,`,
       sub: "powering 95% of storefront traffic across Wayfair.com.",
       frames: [
-        { img: IMG + "Block-Builder-UI.png", url: "block-builder.wayfair.com", bg: "#F4F4F5" },
-        { img: IMG + "wayfair.png", url: "wayfair.com", bg: "#F4F4F5" }
+        { img: IMG + "Block-Builder-UI.webp", url: "block-builder.wayfair.com", bg: "#F4F4F5" },
+        { img: IMG + "wayfair.webp", url: "wayfair.com", bg: "#F4F4F5" }
       ],
       notes: "Context · Block Builder = internal CMS · 7 job roles · 50+ teams · powers ~95% of storefront traffic (CONFIRM) · left: the Block Builder editor → right: what it produces on Wayfair.com."
     },
@@ -952,7 +923,7 @@ DECKS.figma = {
       eyebrowInBody: true,
       h: `I kept hearing users say the platform was hard to use`,
       body: `In Slack and weekly meetings, users across different roles described different problems.`,
-      media: { img: IMG + "wf-slack-feedback.svg?v=3", contain: true, bg: "#EDEDED", note: "Paraphrased from user feedback. Names are pseudonyms." },
+      media: { img: IMG + "wf-slack-feedback.svg?v=4", contain: true, bg: "#EDEDED", note: "Paraphrased from user feedback. Names are pseudonyms." },
       notes: "User feedback · paraphrased quotes (pseudonyms) from weekly user meetings and Slack · recurring friction: can't find Create New Block, drawers overload, draft child blocks not showing, test variation not previewing, duplicate scrollbars, wanting to compare child blocks side by side."
     },
     /* 10e — User research (workshops / audits) — add images */
@@ -1006,9 +977,9 @@ DECKS.figma = {
       h: `AI assistance made editing even harder`,
       sub: `Example: Adding a banner block to a new page`,
       cols: [
-        { step: "edit", branch: "edit-a", e: "🔍", title: "AI agent button is hard to find", img: IMG + "wf-blocky-floating-button.png?v=5", pos: "left bottom", cap: "Blocky's small floating button was easy to miss in the bottom-left corner." },
-        { step: "edit", branch: "edit-b", e: "🚫", title: "Features become unavailable", img: IMG + "wf-blocky-open.png?v=1", cap: "While Blocky was open, users couldn't access other features." },
-        { step: "review", e: "🔄", title: "Repeated drawer toggling", imgs: [IMG + "wf-blocky-open.png?v=1", IMG + "wf-blocky-close.png?v=4"], auto: true, cap: "Users closed Blocky to check Preview, then reopened it to keep editing." }
+        { step: "edit", branch: "edit-a", e: "🔍", title: "AI agent button is hard to find", img: IMG + "wf-blocky-floating-button.webp?v=5", pos: "left bottom", cap: "Blocky's small floating button was easy to miss in the bottom-left corner." },
+        { step: "edit", branch: "edit-b", e: "🚫", title: "Features become unavailable", img: IMG + "wf-blocky-open.webp?v=1", cap: "While Blocky was open, users couldn't access other features." },
+        { step: "review", e: "🔄", title: "Repeated drawer toggling", imgs: [IMG + "wf-blocky-open.webp?v=1", IMG + "wf-blocky-close.webp?v=4"], auto: true, cap: "Users closed Blocky to check Preview, then reopened it to keep editing." }
       ],
       notes: "The problem (AI-assisted workflow) · placeholder slide · swap in screens/videos of the AI agent flow and write the real captions before presenting."
     },
@@ -1043,8 +1014,8 @@ DECKS.figma = {
         { emoji: "👩🏻‍💼", chip: "Manual workflow" },
         { icon: IMG + "blocky-ai.png", chip: "AI-assisted workflow" }
       ],
-      img: IMG + "wf-after-preview.png?v=6",
-      img2: IMG + "wf-after-preview-closed.png?v=1",
+      img: IMG + "wf-after-preview.webp?v=6",
+      img2: IMG + "wf-after-preview-closed.webp?v=1",
       afterLabel: "After · 3-panel layout",
       beforeLabel: "Before · Shared right panel",
       beforePain: "The preview was out of sight while editing.",
@@ -1066,8 +1037,8 @@ DECKS.figma = {
         { emoji: "👩🏻‍💼", chip: "Manual workflow" },
         { icon: IMG + "blocky-ai.png", chip: "AI-assisted workflow" }
       ],
-      img: IMG + "wf-after-features.png?v=6",
-      imgs: [IMG + "wf-after-features.png?v=6", IMG + "wf-after-features-closed.png?v=2", IMG + "wf-after-all-closed.png?v=1"],
+      img: IMG + "wf-after-features.webp?v=6",
+      imgs: [IMG + "wf-after-features.webp?v=6", IMG + "wf-after-features-closed.webp?v=2", IMG + "wf-after-all-closed.webp?v=1"],
       afterLabel: "After · 3-panel layout",
       beforeLabel: "Before · Shared right panel",
       beforePain: "Tools and features were hard to reach.",
@@ -1116,7 +1087,7 @@ DECKS.figma = {
       topChip: { icon: IMG + "blocky-ai.png", chip: "AI-assisted" },
       sub: "Use Blocky while keeping Preview open.",
       subInline: true,
-      media: { img: IMG + "wf-blocky-new-demo.png?v=1", fill: true, bg: "#F4F4F5", pad: "40px 40px 0", round: true },
+      media: { img: IMG + "wf-blocky-new-demo.webp?v=1", fill: true, bg: "#F4F4F5", pad: "40px 40px 0", round: true },
       timeline: true,
       timelineOpts: { editBg: null, reviewBg: null, alwaysActive: true },
       notes: "AI-assisted workflow · use Blocky (the AI agent) on the left while the Preview stays open on the right · 'While editing' and 'Review changes' shown green by default (editing and reviewing happen at once)."
@@ -1129,7 +1100,7 @@ DECKS.figma = {
       section: "Wayfair Internal platform",
       noHeader: true,
       panels: [
-        { tone: "light", eyebrow: "Design solution", h: "A three-panel workspace", body: "Switch features, edit, and preview in one workspace." },
+        { tone: "light", eyebrow: "Design solution", h: "A three-panel workspace", body: "Switch between manual editing and AI assistance while keeping Preview in view." },
         { tone: "dark", eyebrow: "Team vision", h: "Build an AI-driven platform", body: "Make AI part of users' everyday work." }
       ],
       notes: "Two-panel split · left: the shipped three-panel workspace · right: the team's forward vision of making AI part of everyday work."
@@ -1142,8 +1113,8 @@ DECKS.figma = {
       section: "Wayfair Internal platform",
       noHeader: true,
       panels: [
-        { tone: "light", eyebrow: "Design solution", h: "A three-panel workspace", body: "Switch features, edit, and preview in one workspace." },
-        { tone: "gray", op: "+", eyebrow: "The connection", h: "Our internal AI agent", body: "Open the agent on the left, keep editing in the center, and verify its output on the right." },
+        { tone: "light", eyebrow: "Design solution", h: "A three-panel workspace", body: "Switch between manual editing and AI assistance while keeping Preview in view." },
+        { tone: "gray", op: "+", eyebrow: "The connection", h: "Blocky in the new workspace", body: "Show how the three-panel design could support the team’s AI vision." },
         { tone: "dark", op: "=", eyebrow: "Team vision", h: "Build an AI-driven platform", body: "Make AI part of users' everyday work." }
       ],
       notes: "Three-panel relationship · the shipped three-panel workspace + our internal AI agent = an AI-driven platform · the agent slots into the same left/center/right flow."
@@ -1192,9 +1163,9 @@ DECKS.figma = {
         cite: "John, Director of Engineering"
       },
       right: {
-        eyebrow: "Design solution",
-        h: "Moved the redesign from roadmap to engineering planning",
-        body: "After the director's feedback, the PM reached out to put the redesign on the September roadmap. Together, we brought it to engineering to estimate the work and decide what could ship first."
+        eyebrow: "After the demo",
+        h: "The redesign made it onto the roadmap",
+        body: "A few days after the demo, our PM reached out to add the redesign to the roadmap. I worked with engineering to scope the first release and decide what to save for later."
       },
       notes: "Securing team buy-in · the director's reaction to the prototype moved the redesign from roadmap to engineering planning · PM put it on the September roadmap, then we took it to engineering to estimate and sequence the work."
     },
@@ -1212,7 +1183,7 @@ DECKS.figma = {
         "Deferred Auto-Save and MiniTree to post-MVP",
         "Aligned on scope before engineering estimated the work"
       ],
-      media: { imgs: [IMG + "wf-scope-board.png?v=1", IMG + "wf-planning-doc.webp?v=2"] },
+      media: { imgs: [IMG + "wf-scope-board.webp?v=1", IMG + "wf-planning-doc.webp?v=2"] },
       notes: "Collaborating with engineering to scope the release · we walked through the designs together and split the work into an MVP (ship first) and post-MVP follow-ups (Auto-Save, MiniTree) · the board is shown as a reference for how we grouped and sequenced the work with the team."
     },
     /* Section cover — Solution */
@@ -1224,6 +1195,13 @@ DECKS.figma = {
       h: "Solution",
       notes: "Section cover · opens the Solution walkthrough."
     },
+    /* Solution — Flexible panel architecture */
+    {
+      layout: "fullimage",
+      id: "fgFlexPanel",
+      img: IMG + "WF-Flexible-Panel-Architecture.webp?v=3",
+      notes: "Flexible panel architecture · how the three-panel workspace is structured so panels can flex and swap."
+    },
     /* Solution — project overview (moved under the scope board) */
     {
       layout: "showcase",
@@ -1231,7 +1209,7 @@ DECKS.figma = {
       eyebrow: "Project overview",
       h: `Edit and preview side by side`,
       titleChip: { emoji: "👩🏻‍💼", chip: "Manual workflow" },
-      media: { img: IMG + "WF-IA.png", fill: true, bg: "#F4F4F5" },
+      media: { img: IMG + "WF-IA.webp?v=3", fill: true, round: true, bg: "#F4F4F5" },
       caps: [
         { pos: "Left", label: "Switch features" },
         { pos: "Center", label: "Edit the page" },
@@ -1246,7 +1224,7 @@ DECKS.figma = {
       eyebrow: "Project overview",
       h: `Switch seamlessly from manual editing to AI assistance`,
       titleChip: { icon: IMG + "blocky-ai.png", chip: "AI-assisted workflow" },
-      media: { img: IMG + "wf-blocky-new-demo.png", fill: true, bg: "#F4F4F5" },
+      media: { img: IMG + "Wayfair-Blocky.webp?v=5", fill: true, bg: "#F4F4F5" },
       caps: [
         { pos: "Left", label: "Blocky AI agent" },
         { pos: "Center", label: "Edit the page" },
@@ -1270,15 +1248,25 @@ DECKS.figma = {
     },
     /* 20b — Impact (supporting visuals) */
     {
-      layout: "showcase",
+      layout: "quotewall",
       counter: "22 / 29",
       id: "fgImpactVisual",
       section: "Wayfair Internal platform",
-      eyebrowInBody: true,
-      eyebrow: "Impact",
+      eyebrow: "User impact",
       h: `What users said after launch`,
-      media: { img: IMG + "WF-user-feedback.png", fill: true, bg: "#F4F4F5" },
-      notes: "Impact · supporting visuals · user feedback after launch (satisfaction up 8.6 points, 59.4 → 68.0; Blocky among the top-3 most-used features) · more screenshots to be added here."
+      quotes: [
+        { text: "Blocky has saved me so much time.", who: "— PM" },
+        { text: "Blocky is a game changer.", who: "— Commercial" },
+        { text: "Blocky is the best!!", who: "— Marketing" },
+        { text: "Love the BB UI these days — feels like the team is constantly looking for ways to make the UI easy to use and understand, and are willing to make major changes to do so!", who: "— Engineer" },
+        { text: "Overall, the UI is intuitive and easy to use.", who: "— Marketing" },
+        { text: "It already does everything I need it to!", who: "— Engineer" },
+        { text: "I super love the new left-sidebar UI.", who: "— Marketing" },
+        { text: "Y’all doing an amazing job with Block Builder! Can’t wait for new features and updates.", who: "— Engineer" },
+        { text: "Love what you’re doing!", who: "— PM" }
+      ],
+      media: { img: IMG + "WF-slack-rollout.webp?v=3", bg: "#F4F2F5" },
+      notes: "Impact · user quotes on the left (up to ~10), Slack rollout screenshot on the right · replace the placeholder quotes with the real ones."
     },
     /* 22 — Appendix (divider) */
     {
@@ -1288,6 +1276,33 @@ DECKS.figma = {
       section: "Wayfair Internal platform",
       h: "Appendix",
       notes: "Appendix divider · supplementary slides follow."
+    },
+    /* Appendix — Agenda (chapters) */
+    {
+      layout: "chapters",
+      id: "fgAgenda",
+      section: "about me",
+      h: `agenda.`,
+      items: [
+        { name: "about me.", desc: "Experience, how I think, and how I work." },
+        { name: "the work.", desc: "Internal Platform Redesign" },
+        { name: "the final pitch.", desc: "Why Figma, and what I'd bring." }
+      ],
+      notes: "Agenda · 3 chapters: about me → the work (Internal Platform Redesign) → the final pitch"
+    },
+    /* Appendix — How I work & think (principles, 2×2) */
+    {
+      layout: "principles",
+      id: "fgPrinciples",
+      section: "about me",
+      h: `How I work & think as a Product Builder`,
+      items: [
+        { name: "Finding clarity", icon: IMG + "icon-finding-clarity.webp", desc: "I look at how people work and where they get stuck. That helps me figure out what to solve first." },
+        { name: "Thinking in systems", icon: IMG + "icon-thinking-in-systems.webp", desc: "I look at how workflows, features, and constraints fit together. That shapes what I change in the design." },
+        { name: "Prototyping to think", icon: IMG + "icon-prototyping-to-think.webp", desc: "I prototype in code to explore ideas early. It helps me see what works and gives the team something to try." },
+        { name: "Building with AI", icon: IMG + "icon-building-with-ai.webp", desc: "I use AI to turn ideas into working prototypes and tools. I test what it builds before I share or ship it." }
+      ],
+      notes: "How I work & think · 4 principles: finding clarity · thinking in systems · prototyping to think · building with AI"
     },
     /* Appendix — Solution 1: workflows a clearer home (text left, video right) */
     {
@@ -1326,7 +1341,7 @@ DECKS.figma = {
       left: {
         eyebrow: "MVP · Ship first",
         h: "Three-panel workspace",
-        img: IMG + "WF-MVP.png",
+        img: IMG + "WF-MVP.webp",
         crop: true,
         zoom: "100%",
         fitH: true,
@@ -1335,7 +1350,7 @@ DECKS.figma = {
       right: {
         eyebrow: "Post-MVP · Build next",
         h: "Direct navigation to nested blocks",
-        img: IMG + "WF-IA.png",
+        img: IMG + "WF-IA.webp",
         crop: true,
         zoom: "200%",
         bg: "#FFFFFF"
@@ -1418,7 +1433,7 @@ DECKS.figma = {
       h: `I turned one overloaded editing page into three focused panels.`,
       cols: [
         {
-          img: IMG + "WF-old-bb.PNG",
+          img: IMG + "WF-old-bb.webp",
           label: "The old editor",
           pts: [
             `<strong class="cmp-term">Information overload</strong>: fields, blocks, and versions all loaded on one scrolling page`,
@@ -1427,7 +1442,7 @@ DECKS.figma = {
           ]
         },
         {
-          img: IMG + "WF-IA.png",
+          img: IMG + "WF-IA.webp",
           label: "The three-panel redesign",
           pts: [
             `<strong class="cmp-term cmp-term--fix">One job per panel</strong>: navigate, edit, and preview are separated`,
@@ -1447,9 +1462,9 @@ DECKS.figma = {
       eyebrow: "How I shaped the direction",
       h: `I started by understanding the workflows, exploring different workspace models, and prototyping the strongest ideas.`,
       cards: [
-        { cap: "01 · Understand", sub: "Existing workflows + user interviews + workshop", img: IMG + "WF-Design-Expolration2.png", contain: true, ar: "4/3" },
-        { cap: "02 · Explore", sub: "Industry design patterns", img: IMG + "WF-competitive-research.png", contain: true, ar: "4/3" },
-        { cap: "03 · Prototype", sub: "Test ideas + align with the team", img: IMG + "WF-IA.png", contain: true, ar: "4/3" }
+        { cap: "01 · Understand", sub: "Existing workflows + user interviews + workshop", img: IMG + "WF-Design-Expolration2.webp", contain: true, ar: "4/3" },
+        { cap: "02 · Explore", sub: "Industry design patterns", img: IMG + "WF-competitive-research.webp", contain: true, ar: "4/3" },
+        { cap: "03 · Prototype", sub: "Test ideas + align with the team", img: IMG + "WF-IA.webp", contain: true, ar: "4/3" }
       ],
       notes: "How I shaped the direction · understand (workflows, interviews, workshop) → explore (industry patterns) → prototype (test + align) · swap in the real workshop / competitor / prototype screenshots."
     },
@@ -1778,7 +1793,7 @@ function slideInnerHTML(s) {
           ${(s.cards || []).map(c => `<div class="stcol">
             <p class="stcol__desc">${esc(c.lead)}</p>
             <div class="stcol__btm">
-              <div class="stcol__num${c.green ? " stcol__num--green" : ""}">${c.numRed ? `<span class="stcol__num--red">${esc(c.num)}</span>` : esc(c.num)}${c.num2 ? `<br>${esc(c.num2)}` : ""}</div>
+              <div class="stcol__num${c.green ? " stcol__num--green" : ""}">${c.numRed ? `<span class="stcol__num--red">${esc(c.num)}</span>` : esc(c.num)}${c.num2 ? `<br>${esc(c.num2).replace(/^(→)/, '<span class="stcol__arrow">$1</span>')}` : ""}</div>
               ${c.sub ? `<p class="stcol__sub">${esc(c.sub)}</p>` : ""}
             </div>
           </div>`).join("")}
@@ -2664,6 +2679,27 @@ function slideInnerHTML(s) {
             ${(s.steps || []).map((t, i) => `<div class="ovw__row"><span class="ovw__num">${String(i + 1).padStart(2, "0")}</span><span class="ovw__text">${esc(t)}</span></div>`).join("")}
           </div>
         </div>`;
+
+    case "quotewall": {
+      const m = s.media || {};
+      return `${s.counter ? `<span class="slide-counter">${esc(s.counter)}</span>` : ""}
+        <div class="qw">
+          <div class="qw__left">
+            ${s.eyebrow ? `<p class="s-eyebrow">${esc(s.eyebrow)}</p>` : ""}
+            <h2 class="qw__title">${s.h}</h2>
+            <div class="qw__quotes">
+              ${(s.quotes || []).map(q => `<blockquote class="qw__q">${q.text ? esc(q.text) : `<span class="qw__ph">Quote</span>`}${q.who ? `<cite class="qw__cite">${esc(q.who)}</cite>` : ""}</blockquote>`).join("")}
+            </div>
+          </div>
+          <div class="qw__right"${m.bg ? ` style="background:${m.bg}"` : ""}>
+            ${m.img ? `<img src="${m.img}" alt="">` : `<span class="ph-tag">FILL IN</span>`}
+          </div>
+        </div>`;
+    }
+
+    case "fullimage":
+      return `${s.counter ? `<span class="slide-counter">${esc(s.counter)}</span>` : ""}
+        <div class="fullimg"${s.bg ? ` style="background:${s.bg}"` : ""}>${s.img ? `<img src="${s.img}" alt="">` : `<span class="ph-tag">FILL IN</span>`}</div>`;
 
     case "blank":
       return "";
