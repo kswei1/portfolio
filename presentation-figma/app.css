@@ -1916,6 +1916,12 @@ body.is-audience .present { background: #FAFAF8; }
 .ms--bleed .ms__media { border-radius: 0; }
 .ms--bleed .ms__media video, .ms--bleed .ms__media img { width: auto; height: 100%; max-width: 100%; border-radius: 12px; }
 .ms--bleed .ms__text { padding: 60px 84px 60px 64px; }
+/* click-to-play video in a mediasplit: wrapper hugs the video so the play button centers over it */
+.ms__media .sc-vid { width: auto; height: 100%; max-width: 100%; }
+.ms__media .sc-vid video { width: auto; height: 100%; max-width: 100%; border-radius: 12px; }
+.ms__media--contain .sc-vid, .ms__media--contain .sc-vid video { height: 100%; }
+.ms__media .sc-vid .pf-vid__play { width: 56px; height: 56px; }
+.ms__media .sc-vid .pf-vid__play::before { border-width: 8px 0 8px 13px; margin-left: 4px; }
 /* reference-image variant: wider text on the left, a smaller image card (centered) on the right */
 .ms--refimg { grid-template-columns: 1.3fr 1fr; align-items: center; }
 .ms--refimg .ms__media { align-self: center; flex-direction: column; gap: 14px; background: transparent; border-radius: 0; padding: 0; overflow: visible; }
@@ -1978,6 +1984,8 @@ body.is-audience .present { background: #FAFAF8; }
 .imp__media img { width: 100%; height: 100%; object-fit: contain; display: block; }
 .imp__right { display: flex; flex-direction: column; min-width: 0; }
 .imp__title { font-family: var(--font); font-size: 33px; font-weight: 400; letter-spacing: -0.0275em; line-height: 1.2; color: #000; margin: 0 0 40px; text-wrap: pretty; }
+.imp__title:has(+ .imp__body) { margin-bottom: 18px; }
+.imp__body { font-family: var(--font); font-size: 19px; line-height: 1.5; color: var(--text-2); margin: 0 0 8px; max-width: 42ch; text-wrap: pretty; }
 .imp__stats { display: flex; flex-direction: column; justify-content: space-between; flex: 1 1 auto; min-width: 0; padding: 4px 0; gap: 28px; }
 .imp__stats--bottom { justify-content: flex-end; gap: 40px; }
 .imp__stats--bottom .imp__lbl { font-size: 20px; font-weight: 400; color: #52525B; }
@@ -2003,6 +2011,15 @@ body.is-audience .present { background: #FAFAF8; }
 .imp--bleed .imp__media { border-radius: 0; height: 100%; }
 .imp--bleed .imp__media--cap { padding: 48px 48px 0; }
 .imp--bleed .imp__right { padding: 60px 84px 60px 56px; }
+/* image wrapped in a desktop browser frame, centered on a light panel */
+.imp__media--frame { background: #F4F4F5; padding: 40px; align-items: center; justify-content: center; }
+.imp--bleed .imp__media--frame { padding: 48px; }
+.imp__media--frame .pc__win {
+  width: 100%; height: auto; border-radius: 10px; overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.08); box-shadow: 0 24px 60px -18px rgba(0, 0, 0, 0.4);
+}
+.imp__media--frame .pc__screen { flex: 0 0 auto; aspect-ratio: 2000 / 1189; background: #FFFFFF; }
+.imp__media--frame .pc__screen img { width: 100%; height: 100%; object-fit: cover; object-position: left top; }
 
 /* ── chapters layout (agenda: title + chapter list left, image right) ── */
 .l-chapters { justify-content: center; }

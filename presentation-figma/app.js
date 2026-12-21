@@ -1147,7 +1147,7 @@ DECKS.figma = {
         "Check the result in Preview without closing Blocky"
       ],
       bleed: true,
-      media: { video: "../assets/videos/wf-blocky-demo.mp4", contain: true, bg: "#EDEDED", pad: "32px 24px", speed: 1.2 },
+      media: { video: "../assets/videos/wf-blocky-demo.mp4", contain: true, bg: "#EDEDED", pad: "32px 24px", speed: 1.2, click: true },
       notes: "Code prototype · gave the team and stakeholders a workflow to react to · ask the AI agent to create a block → see it respond → check the result in the right-side preview · Blocky demo recording."
     },
     /* NEW — buy-in quote + outcome, inserted after the prototype */
@@ -1268,6 +1268,49 @@ DECKS.figma = {
       media: { img: IMG + "WF-slack-rollout.webp?v=3", bg: "#F4F2F5" },
       notes: "Impact · user quotes on the left (up to ~10), Slack rollout screenshot on the right · replace the placeholder quotes with the real ones."
     },
+    {
+      layout: "overview",
+      id: "fgProject2Cover",
+      bgLight: "var(--fuchsia-50)",
+      tag: "Project 2",
+      h: `Wayfair Shop with AI`,
+      steps: ["Context & product strategy", "Technical exploration", "AI-assisted building", "Product vision & demo"],
+      notes: "Section cover · opens Project 2 — Wayfair Shop with AI · bottom row previews the four phases of the walkthrough."
+    },
+    {
+      layout: "projectcover",
+      id: "fgProject2Cover2",
+      h: `Building a working prototype to explore Wayfair’s in-house AI shopping vision`,
+      body: `As the product designer, I built a Chrome extension to explore an in-house AI shopping experience while supporting near-term UX improvements and preparing a vision for leadership.`,
+      mediaBg: "var(--fuchsia-700)",
+      notes: "Project 2 title card · built a Chrome extension to explore an in-house AI shopping experience, support near-term UX improvements, and prepare a vision for leadership · placeholder image, swap in the prototype screenshot before presenting."
+    },
+    {
+      layout: "impactsplit",
+      id: "fgShopAIContext",
+      section: "Wayfair Shop with AI",
+      eyebrow: "Context",
+      bleed: true,
+      h: `Wayfair’s first conversational AI shopping agent`,
+      body: `We partnered with Google to accelerate time to market rather than building an in-house agent. Shop with AI is now live on desktop and mobile web only, with A/B testing underway before general availability.`,
+      media: { img: IMG + "wf-shopwithai-context.webp", frame: true, addr: "wayfair.com", bg: "#F4F4F5" },
+      notes: "Project 2 context · Wayfair's first conversational AI shopping agent · partnered with Google to launch Shop with AI rather than building in-house, to accelerate time to market · Wayfair.com with the Shop with AI panel open."
+    },
+    { layout: "blank", id: "fgP2Blank1", notes: "" },
+    { layout: "blank", id: "fgP2Blank2", notes: "" },
+    { layout: "blank", id: "fgP2Blank3", notes: "" },
+    { layout: "blank", id: "fgP2Blank4", notes: "" },
+    { layout: "blank", id: "fgP2Blank5", notes: "" },
+    { layout: "blank", id: "fgP2Blank6", notes: "" },
+    { layout: "blank", id: "fgP2Blank7", notes: "" },
+    { layout: "blank", id: "fgP2Blank8", notes: "" },
+    { layout: "blank", id: "fgP2Blank9", notes: "" },
+    { layout: "blank", id: "fgP2Blank10", notes: "" },
+    { layout: "blank", id: "fgP2Blank11", notes: "" },
+    { layout: "blank", id: "fgP2Blank12", notes: "" },
+    { layout: "blank", id: "fgP2Blank13", notes: "" },
+    { layout: "blank", id: "fgP2Blank14", notes: "" },
+    { layout: "blank", id: "fgP2Blank15", notes: "" },
     /* 22 — Appendix (divider) */
     {
       layout: "divider",
@@ -2421,7 +2464,9 @@ function slideInnerHTML(s) {
       const m = s.media || {};
       const cropStyle = m.cropTL ? ` style="width:${m.zoom || "130%"};height:${m.zoom || "130%"}"` : "";
       const inner = m.video
-        ? `<video src="${m.video}" autoplay loop muted playsinline${m.speed ? ` data-speed="${m.speed}"` : ""}${cropStyle}></video>`
+        ? (m.click
+          ? `<div class="sc-vid js-video-toggle" title="Click to play"><video src="${m.video}" muted loop playsinline preload="metadata"${m.speed ? ` data-speed="${m.speed}"` : ""}${cropStyle}></video><span class="pf-vid__play" aria-hidden="true"></span></div>`
+          : `<video src="${m.video}" autoplay loop muted playsinline${m.speed ? ` data-speed="${m.speed}"` : ""}${cropStyle}></video>`)
         : m.imgs
         ? m.imgs.map(src => `<img src="${src}" alt="">`).join("")
         : m.img
@@ -2522,11 +2567,12 @@ function slideInnerHTML(s) {
       const m = s.media || {};
       return `${s.counter ? `<span class="slide-counter">${esc(s.counter)}</span>` : ""}
         <div class="imp${s.bleed ? " imp--bleed" : ""}">
-          <div class="imp__media${m.cap ? " imp__media--cap" : ""}${m.crop ? " imp__media--crop imp__media--crop-" + m.crop : ""}"${m.bg ? ` style="background:${m.bg}"` : ""}>${m.img ? `<img src="${m.img}" alt="">` : `<span class="ph-tag">FILL IN</span>`}${m.cap ? `<p class="imp__cap">${esc(m.cap)}</p>` : ""}</div>
+          <div class="imp__media${m.cap ? " imp__media--cap" : ""}${m.frame ? " imp__media--frame" : ""}${m.crop ? " imp__media--crop imp__media--crop-" + m.crop : ""}"${m.bg ? ` style="background:${m.bg}"` : ""}>${m.img ? (m.frame ? `<div class="pc__win"><div class="pc__bar"><span class="pc__dots"><span class="pf-dot pf-dot--r"></span><span class="pf-dot pf-dot--y"></span><span class="pf-dot pf-dot--g"></span></span><span class="pc__addr"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 10V8a6 6 0 1 1 12 0v2" stroke="#9AA0A6" stroke-width="2" stroke-linecap="round"/><rect x="4" y="10" width="16" height="10" rx="2.5" fill="#9AA0A6"/></svg>${esc(m.addr || "wayfair.com")}</span></div><div class="pc__screen"><img src="${m.img}" alt=""></div></div>` : `<img src="${m.img}" alt="">`) : `<span class="ph-tag">FILL IN</span>`}${m.cap ? `<p class="imp__cap">${esc(m.cap)}</p>` : ""}</div>
           <div class="imp__right">
             ${s.eyebrow ? `<p class="s-eyebrow">${esc(s.eyebrow)}</p>` : ""}
             ${s.h ? `<h2 class="imp__title">${s.h}</h2>` : ""}
             <div class="imp__stats${s.statsBottom ? " imp__stats--bottom" : ""}">${metrics}</div>
+            ${s.body ? `<p class="imp__body">${s.body}</p>` : ""}
           </div>
         </div>`;
     }
