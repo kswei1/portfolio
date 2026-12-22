@@ -1280,8 +1280,8 @@ DECKS.figma = {
     {
       layout: "projectcover",
       id: "fgProject2Cover2",
-      h: `Building a working prototype to explore Wayfair’s in-house AI shopping vision`,
-      body: `As the product designer, I built a Chrome extension to explore an in-house AI shopping experience while supporting near-term UX improvements and preparing a vision for leadership.`,
+      h: `Helping teams build and evaluate AI shopping experiences`,
+      body: `As the solo designer, I built a live-site Chrome extension and an automated evaluation framework to support cross-team product development.`,
       mediaBg: "var(--fuchsia-700)",
       notes: "Project 2 title card · built a Chrome extension to explore an in-house AI shopping experience, support near-term UX improvements, and prepare a vision for leadership · placeholder image, swap in the prototype screenshot before presenting."
     },
@@ -1296,21 +1296,194 @@ DECKS.figma = {
       media: { img: IMG + "wf-shopwithai-context.webp", frame: true, addr: "wayfair.com", bg: "#F4F4F5" },
       notes: "Project 2 context · Wayfair's first conversational AI shopping agent · partnered with Google to launch Shop with AI rather than building in-house, to accelerate time to market · Wayfair.com with the Shop with AI panel open."
     },
-    { layout: "blank", id: "fgP2Blank1", notes: "" },
-    { layout: "blank", id: "fgP2Blank2", notes: "" },
-    { layout: "blank", id: "fgP2Blank3", notes: "" },
-    { layout: "blank", id: "fgP2Blank4", notes: "" },
-    { layout: "blank", id: "fgP2Blank5", notes: "" },
-    { layout: "blank", id: "fgP2Blank6", notes: "" },
-    { layout: "blank", id: "fgP2Blank7", notes: "" },
-    { layout: "blank", id: "fgP2Blank8", notes: "" },
-    { layout: "blank", id: "fgP2Blank9", notes: "" },
+    {
+      layout: "scopemap",
+      id: "fgShopAIScope",
+      section: "Wayfair Shop with AI",
+      eyebrow: "Team & scope",
+      h: `A sole designer across a complex cross-functional group`,
+      notes: "Team & scope · I'm the only designer, paired with 1 PM (who reports to a Director and Associate Director) and an 8-person engineering team · we build the agent with the Machine Learning and Data Science teams, and most importantly the Google team · I also align the design with the Homepage, PDP, Browse, and Search teams so it meets each team's UX standards."
+    },
+    {
+      layout: "duosplit",
+      id: "fgShopAIRole",
+      section: "Wayfair Shop with AI",
+      noHeader: true,
+      eyebrow: "My role",
+      panels: [
+        { tone: "fuchsia-light", emoji: "⚡", eyebrow: "Short term", h: "Improve the existing AI experience", body: "Design new features, refine existing interactions, and improve the quality of the live shopping experience." },
+        { tone: "fuchsia-dark", emoji: "🔭", eyebrow: "Long term", h: "Shape the vision for an in-house AI agent", body: "Bring the product vision to life through interactive prototypes to help the team explore feasibility and gain leadership buy-in." }
+      ],
+      notes: "My role · short term: improve the existing Shop with AI experience (new features, refined interactions, higher quality) · long term: shape the vision for an in-house AI agent through interactive prototypes to show feasibility and win leadership buy-in."
+    },
+    {
+      layout: "challenge",
+      id: "fgShopAIGoal",
+      section: "Wayfair Shop with AI",
+      bgLight: "var(--fuchsia-50)",
+      chipTone: "fuchsia",
+      tag: "Challenges",
+      h: `Our workflows couldn’t keep up with rapid releases`,
+      cols: [
+        { label: "Challenge 01", h: "Difficult to validate new experiences on the real site" },
+        { label: "Challenge 02", h: "AI quality checks couldn’t keep up with new releases" }
+      ],
+      notes: "Challenges · our workflows couldn't keep up with rapid releases · (1) difficult to validate new experiences on the real site · (2) AI quality checks couldn't keep up with new releases."
+    },
+    {
+      layout: "branchtree",
+      id: "fgShopAIObjective",
+      section: "Wayfair Shop with AI",
+      bgLight: "#FFFFFF",
+      eyebrow: "My design approach",
+      h: `Turn imagination into reality`,
+      node: "One interactive prototype",
+      cols: [
+        { emoji: "⚡", h: "Support current development", body: "Validate the upcoming side-by-side experience on real Wayfair pages." },
+        { emoji: "🔭", h: "Shape the future product", body: "Demonstrate a realistic in-house AI shopping experience to gain executive buy-in." }
+      ],
+      notes: "My design approach · turn imagination into reality · one interactive prototype branches into two goals — support current development (validate the side-by-side experience on real Wayfair pages) and shape the future product (demonstrate a realistic in-house AI shopping experience to gain executive buy-in)."
+    },
+    {
+      layout: "optioncards",
+      id: "fgShopAIOptions",
+      section: "Wayfair Shop with AI",
+      bgLight: "#FFFFFF",
+      eyebrow: "Prototyping strategy",
+      h: `Three prototyping options`,
+      cols: [
+        { icon: "figma", h: "Figma Make", reason: "Outdated Figma files would require recreating live pages." },
+        { icon: "html", h: "Standalone HTML", reason: "Rebuilding the site and its responsive interactions would take too long." },
+        { icon: "github", h: "Existing site repo", reason: "Site code spans multiple repos, and Google owns the AI drawer." }
+      ],
+      notes: "Prototyping strategy · three prototyping options and why each was ruled out — Figma Make (outdated files would require recreating live pages), Standalone HTML (rebuilding the site and its responsive interactions would take too long), and the existing site repo (code spans multiple repos, and Google owns the AI drawer)."
+    },
+    {
+      layout: "optionpick",
+      id: "fgShopAIPick",
+      section: "Wayfair Shop with AI",
+      bgLight: "#FFFFFF",
+      eyebrow: "Prototyping strategy",
+      h: `A Chrome extension works on the real site`,
+      cols: [
+        { icon: "figma", h: "Figma Make", reason: "Outdated Figma files would require recreating live pages." },
+        { icon: "html", h: "Standalone HTML", reason: "Rebuilding the site and its interactions would take too long." },
+        { icon: "github", h: "Existing site repo", reason: "Code spans multiple repos, and Google owns the AI drawer." }
+      ],
+      pickBadge: "4",
+      pick: {
+        img: "wf-shopwithai-extension.webp?v=2",
+        h: "A custom Chrome extension",
+        reason: "I built an extension that layers the prototype straight onto live Wayfair pages — full control, nothing to rebuild."
+      },
+      notes: "Prototyping strategy · the three options are ruled out and the fourth wins — I built a custom Chrome extension that layers the prototype directly onto live Wayfair pages, giving full control with nothing to rebuild. On advance, the three rejected options shift left and dim while the chosen extension appears on the right."
+    },
+    {
+      layout: "mediafeatures",
+      id: "fgShopAISideBySide",
+      section: "Wayfair Shop with AI",
+      bgLight: "#FFFFFF",
+      eyebrow: "Design considerations",
+      h: `Side-by-side needs to work with the rest of the site`,
+      media: { txt: "Side-by-side prototype video" },
+      items: [
+        { label: "Responsive layouts", body: "Explore how the page adapts across breakpoints." },
+        { label: "Existing interactions", body: "Keep right-side drawers, quick view, and modals accessible." },
+        { label: "Live site content", body: "Account for promotional banners, badges, and changing page content." }
+      ],
+      notes: "Design considerations · side-by-side needs to work with the rest of the site — responsive layouts (how the page adapts across breakpoints), existing interactions (keep right-side drawers, quick view, and modals accessible), and live site content (promotional banners, badges, and changing page content). Video to be added."
+    },
+    {
+      layout: "challenge",
+      id: "fgShopAIChallenge2Intro",
+      section: "Wayfair Shop with AI",
+      bgLight: "var(--fuchsia-50)",
+      chipTone: "fuchsia",
+      tag: "Challenge 2",
+      h: `Slow quality checks`,
+      notes: "Challenge 2 divider · slow quality checks · sets up the AI-evaluation bottleneck in the next slide."
+    },
+    {
+      layout: "rolesplit",
+      id: "fgShopAIBottleneck",
+      section: "Wayfair Shop with AI",
+      bgLight: "#FFFFFF",
+      eyebrow: "Challenge 02: Slow quality checks",
+      eyebrowTone: "fuchsia",
+      h: `AI quality checks lagged behind new releases`,
+      cols: [
+        { emoji: "⏳", h: "Reliance on external evaluation", body: "Google’s evaluation results often take 1–2 weeks, limiting our ability to check AI quality independently." },
+        { emoji: "🔁", h: "Resource-intensive QA", body: "Each new feature requires benchmark testing and QA. A bug bash takes at least 10 people-hours." }
+      ],
+      notes: "Challenge 02: Slow quality checks · AI quality checks lagged behind new releases — reliance on external evaluation (Google’s evaluation results often take 1–2 weeks, limiting our ability to check AI quality independently) and resource-intensive QA (each new feature requires benchmark testing and QA; a bug bash takes at least 10 people-hours)."
+    },
+    {
+      layout: "flowchart",
+      id: "fgShopAIEvalFramework",
+      section: "Wayfair Shop with AI",
+      bgLight: "#FFFFFF",
+      eyebrow: "Solution 2",
+      h: `A framework for AI and design quality checks`,
+      inputs: [
+        { emoji: "💬", title: "Response rubric", sub: "Quality, tone and overall reply" },
+        { emoji: "📋", title: "Design rubric", sub: "Tokens, components and layout" },
+        { emoji: "👥", title: "Real customer prompts", sub: "10–20 prompts, 3 runs each" }
+      ],
+      steps: [
+        { emoji: "🤖", title: "Claude Code · Computer Use", sub: "Enter prompts, inspect UI, capture screenshots" },
+        { emoji: "📊", title: "Evaluation report · Google Sheets", sub: "Pass / Partial / Fail, screenshots, recommendations" },
+        { emoji: "💬", title: "Slack notification", sub: "Automatically share a weekly report" },
+        { emoji: "🧑", title: "Human review & issue handoff", sub: "Validate findings before sharing with engineering" },
+        { emoji: "🗓️", title: "Weekly schedule", sub: "Every Friday at noon" }
+      ],
+      loop: true,
+      notes: "AI evaluation workflow · a framework for AI and design quality checks. Inputs — a response rubric (quality, tone and overall reply), a design rubric (tokens, components, layout) and real customer prompts (10–20 prompts, 3 runs each) — feed Claude Code + Computer Use (enter prompts, inspect UI, capture screenshots), which produces an evaluation report in Google Sheets (Pass/Partial/Fail, screenshots, recommendations), a Slack notification (weekly report), human review and issue handoff (validate before sharing with engineering), on a weekly schedule (every Friday at noon) that loops back."
+    },
     { layout: "blank", id: "fgP2Blank10", notes: "" },
-    { layout: "blank", id: "fgP2Blank11", notes: "" },
-    { layout: "blank", id: "fgP2Blank12", notes: "" },
-    { layout: "blank", id: "fgP2Blank13", notes: "" },
-    { layout: "blank", id: "fgP2Blank14", notes: "" },
-    { layout: "blank", id: "fgP2Blank15", notes: "" },
+    {
+      layout: "impactnext",
+      id: "fgShopAIImpact",
+      section: "Wayfair Shop with AI",
+      bgLight: "#FFFFFF",
+      eyebrow: "Impact & reflection",
+      h: `Helping teams build and evaluate AI experiences`,
+      cards: [
+        { emoji: "🚀", h: "Shared live-site prototype", body: "First MVP in under an hour. Packaged and shared with PMs and engineers to explore real interactions. Positive director feedback." },
+        { emoji: "✅", h: "Repeatable AI quality checks", body: "Manual QA: at least 10 person-hours per bug bash. Automated checks: about 30 minutes per run, plus human review." }
+      ],
+      next: {
+        label: "Next step: Share the framework across CT",
+        body: "My Design Director encouraged me to present the framework at the CT-wide AI meeting so other teams can adapt the AI and design evaluation workflow for their own AI products."
+      },
+      notes: "Impact & reflection · helping teams build and evaluate AI experiences · (1) shared live-site prototype — first MVP in under an hour, packaged and shared with PMs and engineers, positive director feedback · (2) repeatable AI quality checks — manual QA takes at least 10 person-hours per bug bash vs. about 30 minutes per automated run plus human review · next step: share the framework across CT — my Design Director encouraged me to present it at the CT-wide AI meeting so other teams can adapt the AI and design evaluation workflow."
+    },
+    {
+      layout: "challenge",
+      id: "fgWhatsNext",
+      bgLight: "var(--fuchsia-100)",
+      h: `What’s next?`,
+      notes: "Section divider · what's next · light purple background · transitions into the Figma pitch."
+    },
+    {
+      layout: "nextduo",
+      id: "fgFigmaPitch",
+      section: "Wayfair Shop with AI",
+      bgLight: "#FFFFFF",
+      eyebrow: "What I bring to Figma",
+      h: `Combining design craft and a builder mindset to drive impact`,
+      cards: [
+        { img: "WF-IA.webp", bg: "#9743AF", label: "As a designer", caption: "Identify the right problems and design solutions that drive measurable impact" },
+        { phTxt: "Placeholder", bg: "var(--fuchsia-700)", label: "As a builder", caption: "Proactively build, validate, and deliver tools that improve how teams work" }
+      ],
+      notes: "What I bring to Figma · bringing design craft and a builder mindset to AI products · as a designer — identify the right problems and design solutions that drive measurable impact · as a builder — proactively build, validate, and deliver tools that improve how teams work. Second card image is a placeholder for now."
+    },
+    {
+      layout: "thankyou",
+      id: "fgThankYou",
+      bg: "#0A0A0B",
+      h: `Thank you`,
+      notes: "Closing thank-you slide · deep black background · centered 'Thank you' only."
+    },
     /* 22 — Appendix (divider) */
     {
       layout: "divider",
@@ -1728,6 +1901,22 @@ function pfTimelineSVG(opts) {
         ${pill(905, 150, "Review changes", "review", (opts && "reviewBg" in opts) ? opts.reviewBg : (simple ? GREEN : null))}
         ${pill(1058, 104, "Publish")}
       </svg>`;
+}
+
+function optionLogo(k) {
+  if (k === "figma") return `<svg class="oc__logo" viewBox="0 0 38 57" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z" fill="#1abcfe"/><path d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 1 1-19 0z" fill="#0acf83"/><path d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19z" fill="#ff7262"/><path d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z" fill="#f24e1e"/><path d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z" fill="#a259ff"/></svg>`;
+  if (k === "github") return `<svg class="oc__logo" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="#181717" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>`;
+  return `<svg class="oc__logo oc__logo--html" viewBox="0 0 120 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="6" y="6" width="108" height="74" rx="9" fill="#fff" stroke="var(--indigo-700)" stroke-width="2.6"/>
+    <path d="M6 24h108" stroke="var(--indigo-700)" stroke-width="2.6"/>
+    <circle cx="16" cy="15" r="2.3" fill="var(--indigo-700)"/><circle cx="25" cy="15" r="2.3" fill="var(--indigo-700)"/><circle cx="34" cy="15" r="2.3" fill="var(--indigo-700)"/>
+    <rect x="16" y="33" width="88" height="13" rx="3.5" fill="var(--indigo-200)"/>
+    <rect x="16" y="54" width="26" height="18" rx="3.5" fill="var(--fuchsia-200)"/>
+    <rect x="47" y="54" width="26" height="18" rx="3.5" fill="var(--fuchsia-200)"/>
+    <rect x="78" y="54" width="26" height="18" rx="3.5" fill="var(--fuchsia-200)"/>
+    <path d="M60 80v9" stroke="var(--indigo-700)" stroke-width="2.6"/>
+    <rect x="48" y="90" width="24" height="5" rx="2.5" fill="var(--indigo-700)"/>
+  </svg>`;
 }
 
 function slideInnerHTML(s) {
@@ -2364,6 +2553,7 @@ function slideInnerHTML(s) {
       const panels = ps.map(p =>
         `<div class="duo__panel duo__panel--${p.tone || "light"}">
           <div class="duo__inner">
+            ${p.emoji ? `<span class="duo__emoji">${esc(p.emoji)}</span>` : ""}
             ${p.eyebrow ? `<p class="duo__eyebrow">${esc(p.eyebrow)}</p>` : ""}
             <h2 class="duo__title">${esc(p.h)}</h2>
             ${p.body ? `<p class="duo__body">${esc(p.body)}</p>` : ""}
@@ -2373,7 +2563,7 @@ function slideInnerHTML(s) {
         ? `<span class="duo__op" style="left:${(i / n * 100).toFixed(4)}%">${esc(p.op)}</span>`
         : "").join("");
       return `${s.counter ? `<span class="slide-counter">${esc(s.counter)}</span>` : ""}
-        <div class="duo duo--${n}">${panels}${ops}</div>`;
+        <div class="duo duo--${n}">${panels}${ops}${s.eyebrow ? `<p class="duo__kicker">${esc(s.eyebrow)}</p>` : ""}</div>`;
     }
 
     case "probsplit": {
@@ -2480,6 +2670,58 @@ function slideInnerHTML(s) {
             <h2 class="intro-h">${s.h}</h2>
             ${s.body ? `<p class="ms__body">${s.body}</p>` : ""}
             ${s.points ? `<ul class="ms__list">${s.points.map(pt => `<li>${esc(pt)}</li>`).join("")}</ul>` : ""}
+          </div>
+        </div>`;
+    }
+
+    case "flowchart": {
+      const W = 940, H = 440, bH = 54;
+      const box = (b) => `<div class="fc__box${b._in ? " fc__box--in" : ""}" style="left:${b.x}px;top:${b.y}px;width:${b.w}px;height:${bH}px">
+          <div class="fc__bt"><span class="fc__emoji">${b.emoji || ""}</span>${esc(b.title)}</div>
+          ${b.sub ? `<div class="fc__bs">${esc(b.sub)}</div>` : ""}
+        </div>`;
+      const spanX = 90, spanW = 760, cx = spanX + spanW / 2;
+      const inp = s.inputs || [];
+      const n = inp.length, gap = 20;
+      const iw = n > 0 ? (spanW - gap * (n - 1)) / n : spanW;
+      const inputs = inp.map((b, i) => ({ ...b, x: spanX + i * (iw + gap), y: 0, w: iw, _in: true }));
+      const centers = inputs.map(b => b.x + b.w / 2);
+      const steps = (s.steps || []).map((b, i) => ({ ...b, x: spanX, y: 90 + i * 72, w: spanW }));
+      const boxes = [...inputs, ...steps].map(box).join("");
+      const lastY = 90 + (steps.length - 1) * 72 + bH / 2;
+      const wires = `<svg class="fc__wires" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" aria-hidden="true">
+        <defs><marker id="fcah" markerWidth="9" markerHeight="9" refX="5.5" refY="4" orient="auto"><path d="M1,1 L6,4 L1,7" fill="none" stroke="var(--fc-wire)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+        <g fill="none" stroke="var(--fc-wire)" stroke-width="1.4">
+          ${centers.map(c => `<path d="M${c},54 V72"/>`).join("")}
+          ${centers.length > 1 ? `<path d="M${centers[0]},72 H${centers[centers.length - 1]}"/>` : ""}
+          <path d="M${cx},72 V88" marker-end="url(#fcah)"/>
+          ${steps.slice(1).map((b, i) => { const y0 = 90 + i * 72 + bH; return `<path d="M${cx},${y0} V${y0 + 16}" marker-end="url(#fcah)"/>`; }).join("")}
+          ${s.loop ? `<path d="M850,${lastY} H890 V117 H852" marker-end="url(#fcah)"/>` : ""}
+        </g>
+      </svg>`;
+      return `${s.eyebrow ? `<p class="fc__eyebrow">${esc(s.eyebrow)}</p>` : ""}
+        ${s.h ? `<h2 class="fc__title">${esc(s.h)}</h2>` : ""}
+        <div class="fc" style="width:${W}px;height:${H}px">${wires}${boxes}</div>`;
+    }
+
+    case "mediafeatures": {
+      const m = s.media || {};
+      const media = m.video
+        ? `<div class="sc-vid js-video-toggle" title="Click to play"><video src="${m.video}" muted loop playsinline preload="metadata"${m.speed ? ` data-speed="${m.speed}"` : ""}></video><span class="pf-vid__play" aria-hidden="true"></span></div>`
+        : m.img
+        ? `<img src="${m.img}" alt="">`
+        : `<div class="mf__placeholder"><span class="mf__play" aria-hidden="true">▶</span><span class="mf__phtxt">${esc(m.txt || "Video")}</span></div>`;
+      const items = (s.items || []).map(it => `
+        <div class="mf__item">
+          ${it.label ? `<h3 class="mf__label">${esc(it.label)}</h3>` : ""}
+          ${it.body ? `<p class="mf__body">${esc(it.body)}</p>` : ""}
+        </div>`).join("");
+      return `<div class="mf">
+          <div class="mf__media">${media}</div>
+          <div class="mf__text">
+            ${s.eyebrow ? `<p class="s-eyebrow">${esc(s.eyebrow)}</p>` : ""}
+            ${s.h ? `<h2 class="mf__title">${esc(s.h)}</h2>` : ""}
+            <div class="mf__items">${items}</div>
           </div>
         </div>`;
     }
@@ -2709,10 +2951,20 @@ function slideInnerHTML(s) {
     case "divider":
       return `<div class="divider${s.center ? " divider--center" : ""}"><span class="divider__label${s.sm ? " divider__label--sm" : ""}">${esc(s.h)}</span>${s.sub ? `<span class="divider__sub">${esc(s.sub)}</span>` : ""}</div>`;
 
+    case "thankyou":
+      return `<div class="ty">
+          <h2 class="ty__h">${esc(s.h || "Thank you")}</h2>
+          ${s.sub ? `<p class="ty__sub">${esc(s.sub)}</p>` : ""}
+          ${s.contact ? `<p class="ty__contact">${esc(s.contact)}</p>` : ""}
+        </div>`;
+
     case "challenge":
       return `<div class="ch-center">
-          ${s.tag ? `<span class="ch-chip">${esc(s.tag)}</span>` : ""}
+          ${s.eyebrow ? `<p class="ch-eyebrow">${esc(s.eyebrow)}</p>` : ""}
+          ${s.tag ? `<span class="ch-chip${s.chipTone === "fuchsia" ? " ch-chip--fuchsia" : ""}">${esc(s.tag)}</span>` : ""}
           <h2 class="ch-title">${s.h}</h2>
+          ${s.sub ? `<p class="ch-sub">${esc(s.sub)}</p>` : ""}
+          ${s.cols ? `<div class="ch-cols">${s.cols.map(c => `<div class="ch-col">${c.label ? `<p class="ch-col__label">${esc(c.label)}</p>` : ""}<h3 class="ch-col__h">${esc(c.h)}</h3>${c.body ? `<p class="ch-col__body">${esc(c.body)}</p>` : ""}</div>`).join("")}</div>` : ""}
         </div>${s.steps ? `<div class="ch-steps">${s.steps.map((t, i) => `<span class="ch-step"><span class="ch-step__n">${i + 1}</span>${esc(t)}</span>`).join("")}</div>` : ""}`;
 
     case "overview":
@@ -2746,6 +2998,180 @@ function slideInnerHTML(s) {
     case "fullimage":
       return `${s.counter ? `<span class="slide-counter">${esc(s.counter)}</span>` : ""}
         <div class="fullimg"${s.bg ? ` style="background:${s.bg}"` : ""}>${s.img ? `<img src="${s.img}" alt="">` : `<span class="ph-tag">FILL IN</span>`}</div>`;
+
+    case "rolesplit": {
+      const cols = (s.cols || []).map(c => `
+        <div class="rs__col">
+          ${c.emoji ? `<span class="rs__emoji">${esc(c.emoji)}</span>` : ""}
+          ${c.label ? `<p class="rs__label">${esc(c.label)}</p>` : ""}
+          ${c.h ? `<h3 class="rs__h">${esc(c.h)}</h3>` : ""}
+          ${c.body ? `<p class="rs__body">${esc(c.body)}</p>` : ""}
+        </div>`).join("");
+      return `${s.counter ? `<span class="slide-counter">${esc(s.counter)}</span>` : ""}
+        <div class="rs">
+          <div class="rs__head">
+            ${s.eyebrow ? `<p class="s-eyebrow rs__eyebrow${s.eyebrowTone === "fuchsia" ? " rs__eyebrow--fuchsia" : ""}">${esc(s.eyebrow)}</p>` : ""}
+            ${s.h ? `<h2 class="intro-h rs__title">${s.h}</h2>` : ""}
+          </div>
+          <hr class="rs__rule">
+          <div class="rs__cols">${cols}</div>
+        </div>`;
+    }
+
+    case "impactnext": {
+      const cards = (s.cards || []).map(c => `
+        <div class="inx__card">
+          ${c.emoji ? `<span class="inx__emoji" aria-hidden="true">${esc(c.emoji)}</span>` : ""}
+          <h3 class="inx__ch">${esc(c.h)}</h3>
+          <p class="inx__cb">${esc(c.body)}</p>
+        </div>`).join("");
+      return `<div class="inx">
+          <div class="inx__head">
+            ${s.eyebrow ? `<p class="s-eyebrow inx__eyebrow">${esc(s.eyebrow)}</p>` : ""}
+            ${s.h ? `<h2 class="intro-h inx__title">${s.h}</h2>` : ""}
+          </div>
+          <div class="inx__cards">${cards}</div>
+          ${s.next ? `<div class="inx__next">
+            <span class="inx__arrow" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <div class="inx__ntext">
+              ${s.next.label ? `<p class="inx__nlabel">${esc(s.next.label)}</p>` : ""}
+              ${s.next.body ? `<p class="inx__nbody">${esc(s.next.body)}</p>` : ""}
+            </div>
+          </div>` : ""}
+        </div>`;
+    }
+
+    case "nextduo": {
+      const cards = (s.cards || []).map(c => `
+        <div class="ndu__item">
+          <div class="ndu__media" style="background:${c.bg}">
+            ${c.img ? `<img class="ndu__img" src="${IMG + c.img}" alt="">` : `<span class="ndu__ph">${esc(c.phTxt || "Placeholder")}</span>`}
+          </div>
+          ${c.label ? `<p class="ndu__label">${esc(c.label)}</p>` : ""}
+          ${c.caption ? `<p class="ndu__caption">${esc(c.caption)}</p>` : ""}
+        </div>`).join("");
+      return `<div class="ndu">
+          <div class="ndu__head">
+            ${s.eyebrow ? `<p class="s-eyebrow ndu__eyebrow">${esc(s.eyebrow)}</p>` : ""}
+            ${s.h ? `<h2 class="ndu__title">${esc(s.h)}</h2>` : ""}
+          </div>
+          <div class="ndu__grid">${cards}</div>
+        </div>`;
+    }
+
+    case "pitch": {
+      const cards = (s.pillars || []).map(p => `
+        <div class="pit__card">
+          <span class="pit__icon" aria-hidden="true">${esc(p.emoji)}</span>
+          <h3 class="pit__h">${esc(p.h)}</h3>
+          <p class="pit__b">${esc(p.body)}</p>
+          ${p.proof ? `<p class="pit__proof">${esc(p.proof)}</p>` : ""}
+        </div>`).join("");
+      return `<div class="pit">
+          <div class="pit__head">
+            ${s.eyebrow ? `<p class="s-eyebrow pit__eyebrow">${esc(s.eyebrow)}</p>` : ""}
+            ${s.h ? `<h2 class="pit__title">${s.h}</h2>` : ""}
+            ${s.sub ? `<p class="pit__sub">${esc(s.sub)}</p>` : ""}
+          </div>
+          <div class="pit__grid">${cards}</div>
+        </div>`;
+    }
+
+    case "optioncards": {
+      const cols = (s.cols || []).map((c, i) => `
+        <div class="oc__card">
+          <div class="oc__iconwrap">
+            <span class="oc__badge">${i + 1}</span>
+            <div class="oc__tile">${optionLogo(c.icon)}</div>
+          </div>
+          ${c.h ? `<h3 class="oc__h">${esc(c.h)}</h3>` : ""}
+          ${c.reason ? `<p class="oc__reason"><span class="oc__x" aria-hidden="true">✕</span><span>${esc(c.reason)}</span></p>` : ""}
+        </div>`).join("");
+      return `${s.eyebrow ? `<p class="oc__eyebrow">${esc(s.eyebrow)}</p>` : ""}
+        ${s.h ? `<h2 class="oc__title">${esc(s.h)}</h2>` : ""}
+        <div class="oc__grid">${cols}</div>`;
+    }
+
+    case "optionpick": {
+      const small = (s.cols || []).map((c, i) => `
+        <div class="oc__card oc__card--sm is-dimmed">
+          <div class="oc__iconwrap oc__iconwrap--sm">
+            <span class="oc__badge">${i + 1}</span>
+            <div class="oc__tile">${optionLogo(c.icon)}</div>
+          </div>
+          ${c.h ? `<h3 class="oc__h oc__h--sm">${esc(c.h)}</h3>` : ""}
+          ${c.reason ? `<p class="oc__reason oc__reason--sm"><span class="oc__x" aria-hidden="true">✕</span><span>${esc(c.reason)}</span></p>` : ""}
+        </div>`).join("");
+      const p = s.pick || {};
+      return `${s.eyebrow ? `<p class="oc__eyebrow">${esc(s.eyebrow)}</p>` : ""}
+        ${s.h ? `<h2 class="oc__title">${esc(s.h)}</h2>` : ""}
+        <div class="op__layout">
+          <div class="op__rejected">${small}</div>
+          <div class="op__pick">
+            <span class="op__badge">${s.pickBadge || "4"}</span>
+            ${p.img ? `<div class="op__shot"><img src="${IMG + p.img}" alt=""></div>` : ""}
+            <div class="op__pickbody">
+              ${p.h ? `<h3 class="op__h">${esc(p.h)}</h3>` : ""}
+              ${p.reason ? `<p class="op__reason"><span class="op__check" aria-hidden="true">✓</span><span>${esc(p.reason)}</span></p>` : ""}
+            </div>
+          </div>
+        </div>`;
+    }
+
+    case "branchtree": {
+      const cols = (s.cols || []).map(c => `
+        <div class="bt__col">
+          ${c.emoji ? `<span class="bt__emoji">${esc(c.emoji)}</span>` : ""}
+          ${c.h ? `<h3 class="bt__h">${esc(c.h)}</h3>` : ""}
+          ${c.body ? `<p class="bt__body">${esc(c.body)}</p>` : ""}
+        </div>`).join("");
+      return `${s.eyebrow ? `<p class="bt__eyebrow">${esc(s.eyebrow)}</p>` : ""}
+        ${s.h ? `<h2 class="bt__title">${esc(s.h)}</h2>` : ""}
+        <div class="bt__tree">
+          ${s.node ? `<span class="bt__node">${esc(s.node)}</span>` : ""}
+          <svg class="bt__wires" viewBox="0 0 1000 64" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M500 0 V28 M220 28 H780 M220 28 V64 M780 28 V64" fill="none" stroke="var(--surface-2)" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+          </svg>
+          <div class="bt__cols">${cols}</div>
+        </div>`;
+    }
+
+    case "scopemap": {
+      const GRAY = "#C2C2CC", ME = "#6366F1";
+      const PW = 40, PH = 40;
+      const person = (cx, cy, fill, sc) => {
+        sc = sc || 1;
+        const r = 11 * sc, bw = 15 * sc, bh = 14 * sc, br = 8 * sc, gap = 4 * sc, by = cy + r + gap;
+        return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${fill}"/>`
+          + `<path d="M${cx - bw} ${by + bh} L${cx - bw} ${by + br} Q${cx - bw} ${by} ${cx - bw + br} ${by} L${cx + bw - br} ${by} Q${cx + bw} ${by} ${cx + bw} ${by + br} L${cx + bw} ${by + bh} Z" fill="${fill}"/>`;
+      };
+      const blob = (mx, ty, rows, fill) => rows.map((n, ri) => {
+        const sx = mx - ((n - 1) * PW) / 2, cy = ty + ri * PH;
+        let o = ""; for (let c = 0; c < n; c++) o += person(sx + c * PW, cy, fill); return o;
+      }).join("");
+      const tl = (x, y, t, c) => `<text x="${x}" y="${y}" text-anchor="middle" class="${c}">${t}</text>`;
+      const svg = `<svg class="scope-svg" viewBox="0 0 1120 510" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="560" cy="58" r="46" fill="#EEF0FE"/>
+        ${person(560, 46, ME, 1.55)}
+        ${tl(560, 120, "Me · Product Designer", "sc-me")}
+        ${blob(230, 160, [1, 2], GRAY)}${tl(230, 292, "Product &amp; leadership", "sc-ttl")}${tl(230, 313, "1 PM · Director · Assoc. Director", "sc-cap")}
+        ${blob(560, 160, [2, 4, 2], GRAY)}${tl(560, 292, "Engineering", "sc-ttl")}${tl(560, 313, "8 engineers", "sc-cap")}
+        ${blob(890, 160, [1, 3], GRAY)}${tl(890, 292, "★ Google", "sc-ttl")}${tl(890, 313, "Key AI partner", "sc-cap")}
+        ${blob(230, 365, [1, 2], GRAY)}${tl(230, 472, "Machine Learning", "sc-ttl")}
+        ${blob(560, 365, [1, 2], GRAY)}${tl(560, 472, "Data Science", "sc-ttl")}
+        ${blob(890, 365, [1, 3], GRAY)}${tl(890, 472, "Design alignment", "sc-ttl")}${tl(890, 493, "Homepage · PDP · Browse · Search", "sc-cap")}
+      </svg>`;
+      return `${s.counter ? `<span class="slide-counter">${esc(s.counter)}</span>` : ""}
+        <div class="scope">
+          <div class="scope__head">
+            ${s.eyebrow ? `<p class="s-eyebrow rs__eyebrow">${esc(s.eyebrow)}</p>` : ""}
+            ${s.h ? `<h2 class="intro-h scope__title">${s.h}</h2>` : ""}
+          </div>
+          <div class="scope__diagram">${svg}</div>
+        </div>`;
+    }
 
     case "blank":
       return "";
